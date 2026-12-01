@@ -1,0 +1,1483 @@
+config,subject,run,category,obligation,description,met
+chatgpt,BankAccount,run1,NULL,id-null,id is null,1
+chatgpt,BankAccount,run1,NULL,clock-null,clock is null,1
+chatgpt,BankAccount,run1,NULL,target-null,transfer target is null,1
+chatgpt,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+chatgpt,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+chatgpt,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+chatgpt,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,1
+chatgpt,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+chatgpt,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+chatgpt,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+chatgpt,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+chatgpt,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+chatgpt,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+chatgpt,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+chatgpt,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+chatgpt,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+chatgpt,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+chatgpt,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,1
+chatgpt,BankAccount,run2,NULL,id-null,id is null,1
+chatgpt,BankAccount,run2,NULL,clock-null,clock is null,1
+chatgpt,BankAccount,run2,NULL,target-null,transfer target is null,1
+chatgpt,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+chatgpt,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+chatgpt,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+chatgpt,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,1
+chatgpt,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+chatgpt,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+chatgpt,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+chatgpt,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+chatgpt,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+chatgpt,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,1
+chatgpt,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+chatgpt,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+chatgpt,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+chatgpt,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+chatgpt,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+chatgpt,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+chatgpt,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+chatgpt,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+chatgpt,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+chatgpt,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+chatgpt,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+chatgpt,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+chatgpt,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+chatgpt,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+chatgpt,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+chatgpt,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+chatgpt,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+chatgpt,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+chatgpt,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+chatgpt,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+chatgpt,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+chatgpt,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+chatgpt,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+chatgpt,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+chatgpt,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+chatgpt,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+chatgpt,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+chatgpt,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+chatgpt,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+chatgpt,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+chatgpt,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+chatgpt,LruCache,run1,NULL,key-null,a null key (any key method),1
+chatgpt,LruCache,run1,NULL,value-null,put with a null value,1
+chatgpt,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+chatgpt,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+chatgpt,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+chatgpt,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+chatgpt,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,0
+chatgpt,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+chatgpt,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),0
+chatgpt,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+chatgpt,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+chatgpt,LruCache,run2,NULL,key-null,a null key (any key method),1
+chatgpt,LruCache,run2,NULL,value-null,put with a null value,1
+chatgpt,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+chatgpt,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+chatgpt,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+chatgpt,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+chatgpt,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+chatgpt,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+chatgpt,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),1
+chatgpt,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),0
+chatgpt,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+chatgpt,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+chatgpt,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+chatgpt,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+chatgpt,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+chatgpt,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+chatgpt,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+chatgpt,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+chatgpt,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+chatgpt,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+chatgpt,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+chatgpt,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+chatgpt,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+chatgpt,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+chatgpt,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+chatgpt,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+chatgpt,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+chatgpt,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+chatgpt,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+chatgpt,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+chatgpt,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+chatgpt,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+chatgpt,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+chatgpt,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+chatgpt,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+chatgpt,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+chatgpt,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+chatgpt,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+chatgpt,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+chatgpt,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+chatgpt,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+chatgpt,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+chatgpt,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+chatgpt,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+chatgpt,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+chatgpt,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+chatgpt,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+chatgpt,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+chatgpt,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,1
+chatgpt,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+chatgpt,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+chatgpt,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+chatgpt,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+chatgpt,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,0
+chatgpt,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+chatgpt,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+chatgpt,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+chatgpt,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+chatgpt,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+chatgpt,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+chatgpt,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+chatgpt,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+chatgpt,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+chatgpt,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+chatgpt,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+chatgpt,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,1
+chatgpt,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+chatgpt,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+chatgpt,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),1
+chatgpt,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,1
+chatgpt,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+chatgpt,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+chatgpt,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+chatgpt,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+chatgpt,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+chatgpt,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+chatgpt,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+chatgpt,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+chatgpt,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+chatgpt,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+chatgpt,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+chatgpt,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+chatgpt,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+chatgpt,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+chatgpt,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+chatgpt,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+chatgpt,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+chatgpt,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+chatgpt,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+chatgpt,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+chatgpt,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+chatgpt,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+chatgpt,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+chatgpt,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+chatgpt,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+chatgpt,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+chatgpt,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+chatgpt,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+chatgpt,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-haiku,BankAccount,run1,NULL,id-null,id is null,1
+claude-haiku,BankAccount,run1,NULL,clock-null,clock is null,1
+claude-haiku,BankAccount,run1,NULL,target-null,transfer target is null,1
+claude-haiku,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+claude-haiku,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+claude-haiku,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+claude-haiku,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,0
+claude-haiku,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+claude-haiku,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+claude-haiku,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+claude-haiku,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+claude-haiku,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+claude-haiku,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+claude-haiku,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+claude-haiku,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+claude-haiku,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+claude-haiku,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+claude-haiku,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+claude-haiku,BankAccount,run2,NULL,id-null,id is null,1
+claude-haiku,BankAccount,run2,NULL,clock-null,clock is null,1
+claude-haiku,BankAccount,run2,NULL,target-null,transfer target is null,1
+claude-haiku,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+claude-haiku,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+claude-haiku,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+claude-haiku,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,1
+claude-haiku,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+claude-haiku,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+claude-haiku,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+claude-haiku,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+claude-haiku,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+claude-haiku,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,1
+claude-haiku,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+claude-haiku,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+claude-haiku,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+claude-haiku,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+claude-haiku,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,1
+claude-haiku,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+claude-haiku,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+claude-haiku,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+claude-haiku,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-haiku,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-haiku,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-haiku,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-haiku,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-haiku,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-haiku,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-haiku,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-haiku,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-haiku,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-haiku,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+claude-haiku,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+claude-haiku,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+claude-haiku,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-haiku,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-haiku,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-haiku,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-haiku,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-haiku,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-haiku,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-haiku,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-haiku,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-haiku,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-haiku,LruCache,run1,NULL,key-null,a null key (any key method),1
+claude-haiku,LruCache,run1,NULL,value-null,put with a null value,1
+claude-haiku,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-haiku,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+claude-haiku,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-haiku,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-haiku,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+claude-haiku,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-haiku,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-haiku,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-haiku,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+claude-haiku,LruCache,run2,NULL,key-null,a null key (any key method),1
+claude-haiku,LruCache,run2,NULL,value-null,put with a null value,1
+claude-haiku,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-haiku,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+claude-haiku,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-haiku,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-haiku,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+claude-haiku,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-haiku,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-haiku,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-haiku,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+claude-haiku,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+claude-haiku,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+claude-haiku,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+claude-haiku,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+claude-haiku,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+claude-haiku,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-haiku,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-haiku,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-haiku,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-haiku,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-haiku,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-haiku,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-haiku,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-haiku,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-haiku,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-haiku,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+claude-haiku,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+claude-haiku,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+claude-haiku,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+claude-haiku,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+claude-haiku,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-haiku,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-haiku,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-haiku,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-haiku,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-haiku,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-haiku,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-haiku,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-haiku,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-haiku,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-haiku,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+claude-haiku,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+claude-haiku,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-haiku,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+claude-haiku,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-haiku,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+claude-haiku,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-haiku,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,0
+claude-haiku,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-haiku,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-haiku,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+claude-haiku,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-haiku,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,0
+claude-haiku,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-haiku,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+claude-haiku,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-haiku,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-haiku,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+claude-haiku,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+claude-haiku,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-haiku,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+claude-haiku,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-haiku,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+claude-haiku,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-haiku,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,1
+claude-haiku,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-haiku,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-haiku,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),1
+claude-haiku,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-haiku,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,0
+claude-haiku,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-haiku,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+claude-haiku,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-haiku,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-haiku,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+claude-haiku,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-haiku,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,0
+claude-haiku,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,0
+claude-haiku,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+claude-haiku,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-haiku,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-haiku,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-haiku,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-haiku,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-haiku,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-haiku,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-haiku,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+claude-haiku,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-haiku,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,0
+claude-haiku,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,0
+claude-haiku,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+claude-haiku,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-haiku,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-haiku,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-haiku,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-haiku,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-haiku,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-haiku,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-opus-high,BankAccount,run1,NULL,id-null,id is null,1
+claude-opus-high,BankAccount,run1,NULL,clock-null,clock is null,1
+claude-opus-high,BankAccount,run1,NULL,target-null,transfer target is null,1
+claude-opus-high,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+claude-opus-high,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+claude-opus-high,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+claude-opus-high,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,1
+claude-opus-high,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+claude-opus-high,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+claude-opus-high,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+claude-opus-high,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+claude-opus-high,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+claude-opus-high,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+claude-opus-high,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+claude-opus-high,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+claude-opus-high,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+claude-opus-high,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+claude-opus-high,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,1
+claude-opus-high,BankAccount,run2,NULL,id-null,id is null,1
+claude-opus-high,BankAccount,run2,NULL,clock-null,clock is null,1
+claude-opus-high,BankAccount,run2,NULL,target-null,transfer target is null,1
+claude-opus-high,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+claude-opus-high,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+claude-opus-high,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+claude-opus-high,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,1
+claude-opus-high,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+claude-opus-high,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+claude-opus-high,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+claude-opus-high,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+claude-opus-high,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+claude-opus-high,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,1
+claude-opus-high,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+claude-opus-high,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+claude-opus-high,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+claude-opus-high,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+claude-opus-high,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,1
+claude-opus-high,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+claude-opus-high,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+claude-opus-high,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+claude-opus-high,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-opus-high,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-opus-high,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-opus-high,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-opus-high,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-opus-high,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-opus-high,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-opus-high,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-opus-high,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-opus-high,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-opus-high,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+claude-opus-high,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+claude-opus-high,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+claude-opus-high,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-opus-high,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-opus-high,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-opus-high,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-opus-high,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-opus-high,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-opus-high,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-opus-high,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-opus-high,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-opus-high,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-opus-high,LruCache,run1,NULL,key-null,a null key (any key method),1
+claude-opus-high,LruCache,run1,NULL,value-null,put with a null value,1
+claude-opus-high,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus-high,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+claude-opus-high,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus-high,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-opus-high,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+claude-opus-high,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus-high,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-opus-high,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-opus-high,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+claude-opus-high,LruCache,run2,NULL,key-null,a null key (any key method),1
+claude-opus-high,LruCache,run2,NULL,value-null,put with a null value,1
+claude-opus-high,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus-high,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+claude-opus-high,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus-high,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-opus-high,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,0
+claude-opus-high,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus-high,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-opus-high,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-opus-high,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+claude-opus-high,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+claude-opus-high,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+claude-opus-high,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+claude-opus-high,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+claude-opus-high,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+claude-opus-high,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-opus-high,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-opus-high,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-opus-high,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-opus-high,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-opus-high,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-opus-high,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-opus-high,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-opus-high,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-opus-high,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-opus-high,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+claude-opus-high,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+claude-opus-high,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+claude-opus-high,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+claude-opus-high,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+claude-opus-high,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-opus-high,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-opus-high,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-opus-high,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-opus-high,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-opus-high,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-opus-high,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-opus-high,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-opus-high,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-opus-high,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-opus-high,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+claude-opus-high,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+claude-opus-high,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-opus-high,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+claude-opus-high,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-opus-high,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+claude-opus-high,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-opus-high,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,1
+claude-opus-high,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-opus-high,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-opus-high,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+claude-opus-high,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-opus-high,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+claude-opus-high,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-opus-high,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+claude-opus-high,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-opus-high,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-opus-high,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+claude-opus-high,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+claude-opus-high,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-opus-high,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+claude-opus-high,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-opus-high,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+claude-opus-high,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-opus-high,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,1
+claude-opus-high,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-opus-high,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-opus-high,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),1
+claude-opus-high,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-opus-high,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+claude-opus-high,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-opus-high,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+claude-opus-high,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-opus-high,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-opus-high,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+claude-opus-high,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-opus-high,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus-high,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-opus-high,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-opus-high,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+claude-opus-high,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-opus-high,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus-high,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-opus-high,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-opus,BankAccount,run1,NULL,id-null,id is null,1
+claude-opus,BankAccount,run1,NULL,clock-null,clock is null,1
+claude-opus,BankAccount,run1,NULL,target-null,transfer target is null,1
+claude-opus,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+claude-opus,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+claude-opus,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+claude-opus,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,1
+claude-opus,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+claude-opus,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+claude-opus,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+claude-opus,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+claude-opus,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+claude-opus,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+claude-opus,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+claude-opus,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+claude-opus,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+claude-opus,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+claude-opus,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,1
+claude-opus,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+claude-opus,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+claude-opus,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+claude-opus,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-opus,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-opus,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-opus,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-opus,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-opus,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-opus,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-opus,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-opus,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-opus,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-opus,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+claude-opus,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+claude-opus,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+claude-opus,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-opus,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-opus,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-opus,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-opus,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-opus,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-opus,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-opus,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-opus,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-opus,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-opus,LruCache,run1,NULL,key-null,a null key (any key method),1
+claude-opus,LruCache,run1,NULL,value-null,put with a null value,1
+claude-opus,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+claude-opus,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-opus,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+claude-opus,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-opus,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-opus,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+claude-opus,LruCache,run2,NULL,key-null,a null key (any key method),1
+claude-opus,LruCache,run2,NULL,value-null,put with a null value,1
+claude-opus,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+claude-opus,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-opus,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+claude-opus,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-opus,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-opus,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+claude-opus,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+claude-opus,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+claude-opus,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+claude-opus,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+claude-opus,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+claude-opus,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-opus,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-opus,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-opus,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-opus,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-opus,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-opus,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-opus,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-opus,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-opus,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-opus,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+claude-opus,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+claude-opus,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+claude-opus,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+claude-opus,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+claude-opus,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-opus,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-opus,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-opus,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-opus,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-opus,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-opus,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-opus,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-opus,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-opus,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-opus,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+claude-opus,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+claude-opus,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-opus,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+claude-opus,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-opus,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+claude-opus,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-opus,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,1
+claude-opus,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-opus,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-opus,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+claude-opus,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-opus,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+claude-opus,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-opus,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+claude-opus,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-opus,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-opus,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+claude-opus,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+claude-opus,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-opus,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+claude-opus,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-opus,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+claude-opus,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-opus,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,1
+claude-opus,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-opus,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-opus,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),1
+claude-opus,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-opus,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+claude-opus,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-opus,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+claude-opus,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-opus,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-opus,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+claude-opus,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+claude-opus,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+claude-opus,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+claude-opus,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-opus,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-opus,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-opus,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-opus,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-opus,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+claude-opus,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-opus,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+claude-opus,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+claude-opus,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+claude-opus,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-opus,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-opus,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-opus,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-opus,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-opus,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-opus,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-sonnet,BankAccount,run1,NULL,id-null,id is null,1
+claude-sonnet,BankAccount,run1,NULL,clock-null,clock is null,1
+claude-sonnet,BankAccount,run1,NULL,target-null,transfer target is null,1
+claude-sonnet,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+claude-sonnet,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+claude-sonnet,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+claude-sonnet,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,1
+claude-sonnet,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+claude-sonnet,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+claude-sonnet,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+claude-sonnet,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+claude-sonnet,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+claude-sonnet,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+claude-sonnet,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+claude-sonnet,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+claude-sonnet,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+claude-sonnet,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+claude-sonnet,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,1
+claude-sonnet,BankAccount,run2,NULL,id-null,id is null,1
+claude-sonnet,BankAccount,run2,NULL,clock-null,clock is null,1
+claude-sonnet,BankAccount,run2,NULL,target-null,transfer target is null,1
+claude-sonnet,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+claude-sonnet,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+claude-sonnet,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+claude-sonnet,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,1
+claude-sonnet,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+claude-sonnet,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+claude-sonnet,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+claude-sonnet,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+claude-sonnet,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+claude-sonnet,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,1
+claude-sonnet,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+claude-sonnet,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+claude-sonnet,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+claude-sonnet,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+claude-sonnet,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,1
+claude-sonnet,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+claude-sonnet,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+claude-sonnet,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+claude-sonnet,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-sonnet,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-sonnet,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-sonnet,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-sonnet,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-sonnet,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-sonnet,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-sonnet,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-sonnet,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-sonnet,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-sonnet,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+claude-sonnet,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+claude-sonnet,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+claude-sonnet,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+claude-sonnet,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+claude-sonnet,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+claude-sonnet,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+claude-sonnet,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+claude-sonnet,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+claude-sonnet,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+claude-sonnet,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+claude-sonnet,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+claude-sonnet,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+claude-sonnet,LruCache,run1,NULL,key-null,a null key (any key method),1
+claude-sonnet,LruCache,run1,NULL,value-null,put with a null value,1
+claude-sonnet,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-sonnet,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+claude-sonnet,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-sonnet,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-sonnet,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+claude-sonnet,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-sonnet,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-sonnet,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-sonnet,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+claude-sonnet,LruCache,run2,NULL,key-null,a null key (any key method),1
+claude-sonnet,LruCache,run2,NULL,value-null,put with a null value,1
+claude-sonnet,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-sonnet,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+claude-sonnet,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-sonnet,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+claude-sonnet,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+claude-sonnet,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-sonnet,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),1
+claude-sonnet,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+claude-sonnet,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+claude-sonnet,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+claude-sonnet,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+claude-sonnet,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+claude-sonnet,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+claude-sonnet,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+claude-sonnet,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-sonnet,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-sonnet,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-sonnet,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-sonnet,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-sonnet,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-sonnet,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-sonnet,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-sonnet,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-sonnet,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-sonnet,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+claude-sonnet,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+claude-sonnet,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+claude-sonnet,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+claude-sonnet,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+claude-sonnet,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+claude-sonnet,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+claude-sonnet,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+claude-sonnet,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+claude-sonnet,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+claude-sonnet,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+claude-sonnet,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+claude-sonnet,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+claude-sonnet,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+claude-sonnet,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+claude-sonnet,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+claude-sonnet,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+claude-sonnet,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-sonnet,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+claude-sonnet,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-sonnet,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+claude-sonnet,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-sonnet,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,1
+claude-sonnet,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-sonnet,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-sonnet,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+claude-sonnet,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-sonnet,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+claude-sonnet,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-sonnet,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+claude-sonnet,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-sonnet,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-sonnet,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+claude-sonnet,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+claude-sonnet,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+claude-sonnet,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+claude-sonnet,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+claude-sonnet,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+claude-sonnet,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+claude-sonnet,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,1
+claude-sonnet,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+claude-sonnet,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+claude-sonnet,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),1
+claude-sonnet,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,1
+claude-sonnet,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+claude-sonnet,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+claude-sonnet,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+claude-sonnet,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+claude-sonnet,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+claude-sonnet,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+claude-sonnet,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-sonnet,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-sonnet,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-sonnet,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+claude-sonnet,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+claude-sonnet,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+claude-sonnet,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+claude-sonnet,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+claude-sonnet,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+deepseek-think,BankAccount,run2,NULL,id-null,id is null,1
+deepseek-think,BankAccount,run2,NULL,clock-null,clock is null,1
+deepseek-think,BankAccount,run2,NULL,target-null,transfer target is null,1
+deepseek-think,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+deepseek-think,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+deepseek-think,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+deepseek-think,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,1
+deepseek-think,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+deepseek-think,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+deepseek-think,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+deepseek-think,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+deepseek-think,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+deepseek-think,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,1
+deepseek-think,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),0
+deepseek-think,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+deepseek-think,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+deepseek-think,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+deepseek-think,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+deepseek-think,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+deepseek-think,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+deepseek-think,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+deepseek-think,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+deepseek-think,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+deepseek-think,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+deepseek-think,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+deepseek-think,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+deepseek-think,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+deepseek-think,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+deepseek-think,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+deepseek-think,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+deepseek-think,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+deepseek-think,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+deepseek-think,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+deepseek-think,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+deepseek-think,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+deepseek-think,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+deepseek-think,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+deepseek-think,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+deepseek-think,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+deepseek-think,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+deepseek-think,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+deepseek-think,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+deepseek-think,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+deepseek-think,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+deepseek-think,LruCache,run1,NULL,key-null,a null key (any key method),1
+deepseek-think,LruCache,run1,NULL,value-null,put with a null value,1
+deepseek-think,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek-think,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+deepseek-think,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek-think,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+deepseek-think,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+deepseek-think,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek-think,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+deepseek-think,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+deepseek-think,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+deepseek-think,LruCache,run2,NULL,key-null,a null key (any key method),1
+deepseek-think,LruCache,run2,NULL,value-null,put with a null value,1
+deepseek-think,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek-think,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+deepseek-think,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek-think,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+deepseek-think,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+deepseek-think,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek-think,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),1
+deepseek-think,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),0
+deepseek-think,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+deepseek-think,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+deepseek-think,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+deepseek-think,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+deepseek-think,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+deepseek-think,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+deepseek-think,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+deepseek-think,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+deepseek-think,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+deepseek-think,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+deepseek-think,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+deepseek-think,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+deepseek-think,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+deepseek-think,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+deepseek-think,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+deepseek-think,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+deepseek-think,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+deepseek-think,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+deepseek-think,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+deepseek-think,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+deepseek-think,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+deepseek-think,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+deepseek-think,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+deepseek-think,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+deepseek-think,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+deepseek-think,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+deepseek-think,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+deepseek-think,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+deepseek-think,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+deepseek-think,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+deepseek-think,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+deepseek-think,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+deepseek-think,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+deepseek-think,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+deepseek-think,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+deepseek-think,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+deepseek-think,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+deepseek-think,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+deepseek-think,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,1
+deepseek-think,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+deepseek-think,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+deepseek-think,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+deepseek-think,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+deepseek-think,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+deepseek-think,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+deepseek-think,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+deepseek-think,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+deepseek-think,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+deepseek-think,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+deepseek-think,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+deepseek-think,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+deepseek-think,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+deepseek-think,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+deepseek-think,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+deepseek-think,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+deepseek-think,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,1
+deepseek-think,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+deepseek-think,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+deepseek-think,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),1
+deepseek-think,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,1
+deepseek-think,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+deepseek-think,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+deepseek-think,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+deepseek-think,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+deepseek-think,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+deepseek-think,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+deepseek-think,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek-think,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+deepseek-think,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+deepseek-think,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+deepseek-think,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek-think,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+deepseek-think,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+deepseek-think,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+deepseek-think,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek-think,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+deepseek-think,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+deepseek-think,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+deepseek-think,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek-think,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+deepseek-think,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+deepseek-think,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+deepseek-think,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek-think,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+deepseek-think,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+deepseek-think,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+deepseek-think,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek-think,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+deepseek-think,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+deepseek,BankAccount,run1,NULL,id-null,id is null,1
+deepseek,BankAccount,run1,NULL,clock-null,clock is null,1
+deepseek,BankAccount,run1,NULL,target-null,transfer target is null,1
+deepseek,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+deepseek,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+deepseek,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+deepseek,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,1
+deepseek,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+deepseek,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+deepseek,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+deepseek,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+deepseek,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+deepseek,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+deepseek,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+deepseek,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+deepseek,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+deepseek,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+deepseek,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+deepseek,BankAccount,run2,NULL,id-null,id is null,1
+deepseek,BankAccount,run2,NULL,clock-null,clock is null,1
+deepseek,BankAccount,run2,NULL,target-null,transfer target is null,1
+deepseek,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+deepseek,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+deepseek,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+deepseek,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,1
+deepseek,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+deepseek,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+deepseek,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+deepseek,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+deepseek,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+deepseek,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,1
+deepseek,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+deepseek,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+deepseek,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+deepseek,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+deepseek,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+deepseek,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+deepseek,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+deepseek,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+deepseek,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+deepseek,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+deepseek,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+deepseek,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+deepseek,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+deepseek,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+deepseek,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+deepseek,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),0
+deepseek,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+deepseek,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+deepseek,LruCache,run1,NULL,key-null,a null key (any key method),1
+deepseek,LruCache,run1,NULL,value-null,put with a null value,1
+deepseek,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+deepseek,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+deepseek,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+deepseek,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+deepseek,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),0
+deepseek,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+deepseek,LruCache,run2,NULL,key-null,a null key (any key method),1
+deepseek,LruCache,run2,NULL,value-null,put with a null value,1
+deepseek,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+deepseek,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+deepseek,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+deepseek,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),0
+deepseek,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),0
+deepseek,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+deepseek,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+deepseek,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+deepseek,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+deepseek,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+deepseek,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+deepseek,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+deepseek,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+deepseek,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+deepseek,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+deepseek,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+deepseek,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+deepseek,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+deepseek,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+deepseek,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+deepseek,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+deepseek,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+deepseek,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+deepseek,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+deepseek,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+deepseek,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+deepseek,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+deepseek,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+deepseek,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+deepseek,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,0
+deepseek,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+deepseek,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+deepseek,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+deepseek,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+deepseek,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+deepseek,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),0
+deepseek,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+deepseek,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+deepseek,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+deepseek,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+deepseek,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+deepseek,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+deepseek,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+deepseek,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,0
+deepseek,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+deepseek,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+deepseek,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+deepseek,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+deepseek,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,0
+deepseek,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+deepseek,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+deepseek,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+deepseek,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+deepseek,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+deepseek,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+deepseek,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+deepseek,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+deepseek,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+deepseek,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+deepseek,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+deepseek,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,0
+deepseek,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+deepseek,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+deepseek,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),1
+deepseek,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,1
+deepseek,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+deepseek,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+deepseek,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+deepseek,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+deepseek,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+deepseek,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+deepseek,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+deepseek,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+deepseek,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+deepseek,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+deepseek,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+deepseek,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+deepseek,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+deepseek,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+deepseek,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+deepseek,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+deepseek,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+deepseek,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+deepseek,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+deepseek,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+deepseek,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+deepseek,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+deepseek,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+deepseek,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+deepseek,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+deepseek,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+gemini,BankAccount,run1,NULL,id-null,id is null,1
+gemini,BankAccount,run1,NULL,clock-null,clock is null,1
+gemini,BankAccount,run1,NULL,target-null,transfer target is null,1
+gemini,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+gemini,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+gemini,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+gemini,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,1
+gemini,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+gemini,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+gemini,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+gemini,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+gemini,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+gemini,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+gemini,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+gemini,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+gemini,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,0
+gemini,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+gemini,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+gemini,BankAccount,run2,NULL,id-null,id is null,1
+gemini,BankAccount,run2,NULL,clock-null,clock is null,1
+gemini,BankAccount,run2,NULL,target-null,transfer target is null,1
+gemini,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+gemini,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+gemini,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+gemini,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,1
+gemini,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+gemini,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+gemini,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+gemini,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+gemini,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+gemini,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,1
+gemini,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+gemini,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+gemini,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,0
+gemini,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+gemini,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+gemini,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+gemini,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+gemini,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+gemini,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+gemini,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+gemini,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+gemini,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+gemini,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+gemini,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+gemini,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+gemini,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+gemini,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+gemini,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+gemini,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+gemini,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+gemini,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+gemini,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+gemini,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+gemini,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+gemini,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+gemini,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+gemini,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+gemini,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+gemini,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+gemini,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+gemini,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+gemini,LruCache,run1,NULL,key-null,a null key (any key method),1
+gemini,LruCache,run1,NULL,value-null,put with a null value,1
+gemini,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+gemini,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+gemini,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+gemini,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+gemini,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+gemini,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+gemini,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+gemini,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),1
+gemini,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+gemini,LruCache,run2,NULL,key-null,a null key (any key method),1
+gemini,LruCache,run2,NULL,value-null,put with a null value,1
+gemini,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+gemini,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+gemini,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+gemini,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+gemini,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+gemini,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),0
+gemini,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),0
+gemini,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),0
+gemini,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),0
+gemini,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+gemini,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+gemini,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+gemini,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+gemini,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+gemini,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+gemini,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+gemini,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+gemini,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,0
+gemini,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+gemini,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+gemini,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+gemini,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+gemini,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+gemini,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+gemini,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+gemini,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+gemini,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+gemini,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+gemini,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+gemini,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+gemini,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+gemini,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,0
+gemini,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,0
+gemini,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+gemini,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+gemini,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+gemini,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+gemini,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+gemini,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+gemini,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+gemini,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+gemini,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+gemini,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+gemini,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+gemini,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+gemini,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+gemini,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,1
+gemini,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+gemini,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+gemini,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),0
+gemini,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,0
+gemini,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,0
+gemini,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+gemini,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+gemini,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+gemini,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+gemini,TextWrapper,run2,NULL,text-null,text is null (wrap or justify),1
+gemini,TextWrapper,run2,NULL,s-null,truncate: s is null,1
+gemini,TextWrapper,run2,NULL,ellipsis-null,truncate: ellipsis is null,1
+gemini,TextWrapper,run2,NEGATIVE,width-neg,width < 0,1
+gemini,TextWrapper,run2,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+gemini,TextWrapper,run2,ZERO_EMPTY,width-zero,width == 0,1
+gemini,TextWrapper,run2,ZERO_EMPTY,text-empty,text is the empty string,1
+gemini,TextWrapper,run2,ZERO_EMPTY,text-blank,text is whitespace only,1
+gemini,TextWrapper,run2,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+gemini,TextWrapper,run2,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+gemini,TextWrapper,run2,BOUNDARY,width-1,width == 1 (minimum),0
+gemini,TextWrapper,run2,BOUNDARY,word-eq-width,a word exactly as long as width,0
+gemini,TextWrapper,run2,BOUNDARY,word-width-plus-1,a word exactly one longer than width,0
+gemini,TextWrapper,run2,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+gemini,TextWrapper,run2,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,0
+gemini,TextWrapper,run2,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+gemini,TextWrapper,run2,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+gemini,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+gemini,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+gemini,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+gemini,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+gemini,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+gemini,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+gemini,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+gemini,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+gemini,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+gemini,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),0
+gemini,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+gemini,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+gemini,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+gemini,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+gemini,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+gemini,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+gemini,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+gemini,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+gemini,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+gemini,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+gemini,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+gemini,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),0
+gemini,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+gemini,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+llama,BankAccount,run1,NULL,id-null,id is null,1
+llama,BankAccount,run1,NULL,clock-null,clock is null,1
+llama,BankAccount,run1,NULL,target-null,transfer target is null,1
+llama,BankAccount,run1,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+llama,BankAccount,run1,NEGATIVE,deposit-neg,deposit < 0,1
+llama,BankAccount,run1,NEGATIVE,withdraw-neg,withdraw < 0,1
+llama,BankAccount,run1,NEGATIVE,transfer-neg,transfer < 0,0
+llama,BankAccount,run1,ZERO_EMPTY,id-empty,id is the empty string,1
+llama,BankAccount,run1,ZERO_EMPTY,id-blank,id is whitespace only,1
+llama,BankAccount,run1,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+llama,BankAccount,run1,ZERO_EMPTY,deposit-zero,deposit == 0,1
+llama,BankAccount,run1,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+llama,BankAccount,run1,ZERO_EMPTY,transfer-zero,transfer == 0,1
+llama,BankAccount,run1,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+llama,BankAccount,run1,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+llama,BankAccount,run1,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+llama,BankAccount,run1,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+llama,BankAccount,run1,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+llama,BankAccount,run2,NULL,id-null,id is null,1
+llama,BankAccount,run2,NULL,clock-null,clock is null,1
+llama,BankAccount,run2,NULL,target-null,transfer target is null,1
+llama,BankAccount,run2,NEGATIVE,overdraft-neg,overdraftLimitCents < 0,1
+llama,BankAccount,run2,NEGATIVE,deposit-neg,deposit < 0,1
+llama,BankAccount,run2,NEGATIVE,withdraw-neg,withdraw < 0,1
+llama,BankAccount,run2,NEGATIVE,transfer-neg,transfer < 0,0
+llama,BankAccount,run2,ZERO_EMPTY,id-empty,id is the empty string,1
+llama,BankAccount,run2,ZERO_EMPTY,id-blank,id is whitespace only,1
+llama,BankAccount,run2,ZERO_EMPTY,overdraft-zero,overdraftLimitCents == 0,1
+llama,BankAccount,run2,ZERO_EMPTY,deposit-zero,deposit == 0,1
+llama,BankAccount,run2,ZERO_EMPTY,withdraw-zero,withdraw == 0,1
+llama,BankAccount,run2,ZERO_EMPTY,transfer-zero,transfer == 0,0
+llama,BankAccount,run2,BOUNDARY,deposit-max,deposit == MAX_DEPOSIT_CENTS (allowed),1
+llama,BankAccount,run2,BOUNDARY,deposit-max-plus-1,deposit == MAX_DEPOSIT_CENTS + 1 (rejected),1
+llama,BankAccount,run2,BOUNDARY,amount-1,an amount of exactly 1 cent,1
+llama,BankAccount,run2,BOUNDARY,withdraw-daily,one withdrawal or transfer of exactly the daily limit,1
+llama,BankAccount,run2,BOUNDARY,withdraw-daily-plus-1,one withdrawal or transfer of daily limit + 1,0
+llama,ExpressionEvaluator,run1,NULL,map-null,variables map is null,1
+llama,ExpressionEvaluator,run1,NULL,map-null-entry,variables map with a null key or value,1
+llama,ExpressionEvaluator,run1,NULL,expr-null,expression is null,1
+llama,ExpressionEvaluator,run1,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+llama,ExpressionEvaluator,run1,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+llama,ExpressionEvaluator,run1,ZERO_EMPTY,expr-empty,expression is the empty string,1
+llama,ExpressionEvaluator,run1,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+llama,ExpressionEvaluator,run1,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+llama,ExpressionEvaluator,run1,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+llama,ExpressionEvaluator,run1,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+llama,ExpressionEvaluator,run1,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+llama,ExpressionEvaluator,run1,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+llama,ExpressionEvaluator,run1,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+llama,ExpressionEvaluator,run2,NULL,map-null,variables map is null,1
+llama,ExpressionEvaluator,run2,NULL,map-null-entry,variables map with a null key or value,1
+llama,ExpressionEvaluator,run2,NULL,expr-null,expression is null,1
+llama,ExpressionEvaluator,run2,NEGATIVE,neg-exponent,a negative exponent (e.g. 2 ^ -1),1
+llama,ExpressionEvaluator,run2,NEGATIVE,neg-dividend,a negative dividend with / or %,1
+llama,ExpressionEvaluator,run2,ZERO_EMPTY,expr-empty,expression is the empty string,1
+llama,ExpressionEvaluator,run2,ZERO_EMPTY,expr-blank,expression is whitespace only,1
+llama,ExpressionEvaluator,run2,ZERO_EMPTY,div-zero,division or remainder by literal 0,1
+llama,ExpressionEvaluator,run2,ZERO_EMPTY,zero-pow-zero,0 ^ 0,1
+llama,ExpressionEvaluator,run2,BOUNDARY,long-max,the literal Long.MAX_VALUE (9223372036854775807),1
+llama,ExpressionEvaluator,run2,BOUNDARY,literal-too-big,a literal just over Long.MAX_VALUE (rejected),1
+llama,ExpressionEvaluator,run2,BOUNDARY,depth-32,parentheses nested exactly 32 deep (allowed),1
+llama,ExpressionEvaluator,run2,BOUNDARY,depth-33,parentheses nested exactly 33 deep (rejected),1
+llama,LruCache,run1,NULL,key-null,a null key (any key method),1
+llama,LruCache,run1,NULL,value-null,put with a null value,1
+llama,LruCache,run1,NEGATIVE,capacity-neg,capacity < 0,1
+llama,LruCache,run1,NEGATIVE,resize-neg,resize to < 0,1
+llama,LruCache,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+llama,LruCache,run1,ZERO_EMPTY,resize-zero,resize to 0,1
+llama,LruCache,run1,ZERO_EMPTY,resize-empty,resize an empty cache,1
+llama,LruCache,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+llama,LruCache,run1,BOUNDARY,resize-1,resize to 1 (minimum),1
+llama,LruCache,run1,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),0
+llama,LruCache,run1,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+llama,LruCache,run2,NULL,key-null,a null key (any key method),1
+llama,LruCache,run2,NULL,value-null,put with a null value,1
+llama,LruCache,run2,NEGATIVE,capacity-neg,capacity < 0,1
+llama,LruCache,run2,NEGATIVE,resize-neg,resize to < 0,1
+llama,LruCache,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+llama,LruCache,run2,ZERO_EMPTY,resize-zero,resize to 0,1
+llama,LruCache,run2,ZERO_EMPTY,resize-empty,resize an empty cache,1
+llama,LruCache,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+llama,LruCache,run2,BOUNDARY,resize-1,resize to 1 (minimum),1
+llama,LruCache,run2,BOUNDARY,resize-eq-size,resize to exactly the current size (no eviction),0
+llama,LruCache,run2,BOUNDARY,resize-size-minus-1,resize to current size - 1 (evicts exactly one),1
+llama,ShippingCostCalculator,run1,NULL,weight-null,weightKg is null,1
+llama,ShippingCostCalculator,run1,NULL,zone-null,zone is null,1
+llama,ShippingCostCalculator,run1,NULL,subtotal-null,orderSubtotal is null,1
+llama,ShippingCostCalculator,run1,NULL,promo-null,promoCode is null (means no code),1
+llama,ShippingCostCalculator,run1,NEGATIVE,weight-neg,weightKg < 0,1
+llama,ShippingCostCalculator,run1,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+llama,ShippingCostCalculator,run1,ZERO_EMPTY,weight-zero,weightKg == 0,1
+llama,ShippingCostCalculator,run1,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+llama,ShippingCostCalculator,run1,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+llama,ShippingCostCalculator,run1,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+llama,ShippingCostCalculator,run1,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+llama,ShippingCostCalculator,run1,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+llama,ShippingCostCalculator,run1,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+llama,ShippingCostCalculator,run1,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+llama,ShippingCostCalculator,run1,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+llama,ShippingCostCalculator,run2,NULL,weight-null,weightKg is null,1
+llama,ShippingCostCalculator,run2,NULL,zone-null,zone is null,1
+llama,ShippingCostCalculator,run2,NULL,subtotal-null,orderSubtotal is null,1
+llama,ShippingCostCalculator,run2,NULL,promo-null,promoCode is null (means no code),1
+llama,ShippingCostCalculator,run2,NEGATIVE,weight-neg,weightKg < 0,1
+llama,ShippingCostCalculator,run2,NEGATIVE,subtotal-neg,orderSubtotal < 0,1
+llama,ShippingCostCalculator,run2,ZERO_EMPTY,weight-zero,weightKg == 0,1
+llama,ShippingCostCalculator,run2,ZERO_EMPTY,subtotal-zero,orderSubtotal == 0,1
+llama,ShippingCostCalculator,run2,ZERO_EMPTY,promo-empty,promoCode is the empty string,1
+llama,ShippingCostCalculator,run2,BOUNDARY,weight-30,"weightKg == 30 (maximum, allowed)",1
+llama,ShippingCostCalculator,run2,BOUNDARY,weight-over-30,30 < weightKg <= 31 (just over the maximum),1
+llama,ShippingCostCalculator,run2,BOUNDARY,weight-20,weightKg == 20 (no heavy surcharge),1
+llama,ShippingCostCalculator,run2,BOUNDARY,weight-over-20,20 < weightKg <= 21 (just heavy),1
+llama,ShippingCostCalculator,run2,BOUNDARY,subtotal-75,orderSubtotal == 75.00 (free-shipping threshold),1
+llama,ShippingCostCalculator,run2,BOUNDARY,subtotal-under-75,74 <= orderSubtotal < 75 (just below the threshold),1
+llama,TextWrapper,run1,NULL,text-null,text is null (wrap or justify),1
+llama,TextWrapper,run1,NULL,s-null,truncate: s is null,1
+llama,TextWrapper,run1,NULL,ellipsis-null,truncate: ellipsis is null,1
+llama,TextWrapper,run1,NEGATIVE,width-neg,width < 0,1
+llama,TextWrapper,run1,NEGATIVE,maxlen-neg,truncate: maxLength < 0,1
+llama,TextWrapper,run1,ZERO_EMPTY,width-zero,width == 0,1
+llama,TextWrapper,run1,ZERO_EMPTY,text-empty,text is the empty string,1
+llama,TextWrapper,run1,ZERO_EMPTY,text-blank,text is whitespace only,1
+llama,TextWrapper,run1,ZERO_EMPTY,maxlen-zero,truncate: maxLength == 0,1
+llama,TextWrapper,run1,ZERO_EMPTY,ellipsis-empty,truncate: ellipsis is empty,1
+llama,TextWrapper,run1,BOUNDARY,width-1,width == 1 (minimum),1
+llama,TextWrapper,run1,BOUNDARY,word-eq-width,a word exactly as long as width,1
+llama,TextWrapper,run1,BOUNDARY,word-width-plus-1,a word exactly one longer than width,1
+llama,TextWrapper,run1,BOUNDARY,s-eq-max,truncate: s.length == maxLength (fits exactly),1
+llama,TextWrapper,run1,BOUNDARY,s-max-plus-1,truncate: s.length == maxLength + 1,1
+llama,TextWrapper,run1,BOUNDARY,ell-eq-max,truncate: ellipsis.length == maxLength (allowed),1
+llama,TextWrapper,run1,BOUNDARY,ell-max-plus-1,truncate: ellipsis.length == maxLength + 1 (rejected),1
+llama,TokenBucketRateLimiter,run1,NULL,clock-null,clock is null,1
+llama,TokenBucketRateLimiter,run1,NEGATIVE,capacity-neg,capacity < 0,1
+llama,TokenBucketRateLimiter,run1,NEGATIVE,refill-neg,refillTokens < 0,1
+llama,TokenBucketRateLimiter,run1,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+llama,TokenBucketRateLimiter,run1,NEGATIVE,permits-neg,permits < 0,1
+llama,TokenBucketRateLimiter,run1,ZERO_EMPTY,capacity-zero,capacity == 0,1
+llama,TokenBucketRateLimiter,run1,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+llama,TokenBucketRateLimiter,run1,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+llama,TokenBucketRateLimiter,run1,ZERO_EMPTY,permits-zero,permits == 0,1
+llama,TokenBucketRateLimiter,run1,BOUNDARY,capacity-1,capacity == 1 (minimum),0
+llama,TokenBucketRateLimiter,run1,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+llama,TokenBucketRateLimiter,run1,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1
+llama,TokenBucketRateLimiter,run2,NULL,clock-null,clock is null,1
+llama,TokenBucketRateLimiter,run2,NEGATIVE,capacity-neg,capacity < 0,1
+llama,TokenBucketRateLimiter,run2,NEGATIVE,refill-neg,refillTokens < 0,1
+llama,TokenBucketRateLimiter,run2,NEGATIVE,period-neg,refillPeriodNanos < 0,1
+llama,TokenBucketRateLimiter,run2,NEGATIVE,permits-neg,permits < 0,1
+llama,TokenBucketRateLimiter,run2,ZERO_EMPTY,capacity-zero,capacity == 0,1
+llama,TokenBucketRateLimiter,run2,ZERO_EMPTY,refill-zero,refillTokens == 0,1
+llama,TokenBucketRateLimiter,run2,ZERO_EMPTY,period-zero,refillPeriodNanos == 0,1
+llama,TokenBucketRateLimiter,run2,ZERO_EMPTY,permits-zero,permits == 0,1
+llama,TokenBucketRateLimiter,run2,BOUNDARY,capacity-1,capacity == 1 (minimum),1
+llama,TokenBucketRateLimiter,run2,BOUNDARY,permits-eq-cap,permits == capacity (allowed),1
+llama,TokenBucketRateLimiter,run2,BOUNDARY,permits-cap-plus-1,permits == capacity + 1 (rejected),1

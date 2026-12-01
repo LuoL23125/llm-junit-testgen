@@ -1,0 +1,832 @@
+{
+  "n_suites": 108,
+  "runs": [
+    "run1",
+    "run2"
+  ],
+  "configs": {
+    "chatgpt": {
+      "n": 12,
+      "compiled_as_is": 12,
+      "repaired": 0,
+      "zero_wrong_oracle": 0,
+      "wrong_assertions_total": 74,
+      "pass_rate_median": 0.955,
+      "pass_rate_mean": 0.885,
+      "faults_detected": 26,
+      "faults_total": 36,
+      "mutation_median": 0.92,
+      "mutation_asis_median": 0.92,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.7725,
+      "tests_median": 52.0,
+      "chars_median": 13524.5,
+      "thinking": {
+        "no": 12,
+        "auto": 0,
+        "yes": 0
+      },
+      "think_seconds_median": null,
+      "stability_range": {
+        "pass_rate": 0.035,
+        "mutation_score": 0.06,
+        "fault_detection": 0.0
+      },
+      "tests_total": 737,
+      "assertions_total": 1300,
+      "suites_with_failing_test": 12
+    },
+    "gemini": {
+      "n": 12,
+      "compiled_as_is": 12,
+      "repaired": 0,
+      "zero_wrong_oracle": 8,
+      "wrong_assertions_total": 13,
+      "pass_rate_median": 1.0,
+      "pass_rate_mean": 0.976,
+      "faults_detected": 32,
+      "faults_total": 36,
+      "mutation_median": 0.905,
+      "mutation_asis_median": 0.905,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.5674999999999999,
+      "tests_median": 38.5,
+      "chars_median": 12800.0,
+      "thinking": {
+        "no": 12,
+        "auto": 0,
+        "yes": 0
+      },
+      "think_seconds_median": null,
+      "stability_range": {
+        "pass_rate": 0.016,
+        "mutation_score": 0.029,
+        "fault_detection": 0.0
+      },
+      "tests_total": 498,
+      "assertions_total": 732,
+      "suites_with_failing_test": 4
+    },
+    "llama": {
+      "n": 12,
+      "compiled_as_is": 11,
+      "repaired": 0,
+      "zero_wrong_oracle": 5,
+      "wrong_assertions_total": 15,
+      "pass_rate_median": 0.982,
+      "pass_rate_mean": 0.977,
+      "faults_detected": 32,
+      "faults_total": 36,
+      "mutation_median": 0.986,
+      "mutation_asis_median": 0.978,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.516,
+      "tests_median": 52,
+      "chars_median": 14233.5,
+      "thinking": {
+        "no": 0,
+        "auto": 12,
+        "yes": 0
+      },
+      "think_seconds_median": null,
+      "stability_range": {
+        "pass_rate": 0.031,
+        "mutation_score": 0.014,
+        "fault_detection": 0.067
+      },
+      "tests_total": 553,
+      "assertions_total": 1093,
+      "suites_with_failing_test": 6
+    },
+    "deepseek": {
+      "n": 12,
+      "compiled_as_is": 11,
+      "repaired": 0,
+      "zero_wrong_oracle": 6,
+      "wrong_assertions_total": 13,
+      "pass_rate_median": 1.0,
+      "pass_rate_mean": 0.976,
+      "faults_detected": 26,
+      "faults_total": 36,
+      "mutation_median": 0.971,
+      "mutation_asis_median": 0.9405,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.3925,
+      "tests_median": 53,
+      "chars_median": 13996.0,
+      "thinking": {
+        "no": 12,
+        "auto": 0,
+        "yes": 0
+      },
+      "think_seconds_median": null,
+      "stability_range": {
+        "pass_rate": 0.013,
+        "mutation_score": 0.015,
+        "fault_detection": 0.067
+      },
+      "tests_total": 613,
+      "assertions_total": 908,
+      "suites_with_failing_test": 5
+    },
+    "claude-sonnet": {
+      "n": 12,
+      "compiled_as_is": 12,
+      "repaired": 0,
+      "zero_wrong_oracle": 6,
+      "wrong_assertions_total": 8,
+      "pass_rate_median": 0.9944999999999999,
+      "pass_rate_mean": 0.988,
+      "faults_detected": 32,
+      "faults_total": 36,
+      "mutation_median": 0.985,
+      "mutation_asis_median": 0.985,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.5835,
+      "tests_median": 54.5,
+      "chars_median": 14210.0,
+      "thinking": {
+        "no": 5,
+        "auto": 7,
+        "yes": 0
+      },
+      "think_seconds_median": 18.0,
+      "stability_range": {
+        "pass_rate": 0.015,
+        "mutation_score": 0.01,
+        "fault_detection": 0.0
+      },
+      "tests_total": 890,
+      "assertions_total": 1179,
+      "suites_with_failing_test": 6
+    },
+    "claude-haiku": {
+      "n": 12,
+      "compiled_as_is": 12,
+      "repaired": 0,
+      "zero_wrong_oracle": 6,
+      "wrong_assertions_total": 15,
+      "pass_rate_median": 0.994,
+      "pass_rate_mean": 0.977,
+      "faults_detected": 32,
+      "faults_total": 36,
+      "mutation_median": 0.985,
+      "mutation_asis_median": 0.985,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.4075,
+      "tests_median": 57.0,
+      "chars_median": 10777.0,
+      "thinking": {
+        "no": 9,
+        "auto": 3,
+        "yes": 0
+      },
+      "think_seconds_median": 34.0,
+      "stability_range": {
+        "pass_rate": 0.019,
+        "mutation_score": 0.022,
+        "fault_detection": 0.0
+      },
+      "tests_total": 665,
+      "assertions_total": 810,
+      "suites_with_failing_test": 6
+    },
+    "claude-opus": {
+      "n": 12,
+      "compiled_as_is": 11,
+      "repaired": 0,
+      "zero_wrong_oracle": 11,
+      "wrong_assertions_total": 0,
+      "pass_rate_median": 1.0,
+      "pass_rate_mean": 1.0,
+      "faults_detected": 33,
+      "faults_total": 36,
+      "mutation_median": 0.985,
+      "mutation_asis_median": 0.9775,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.6205,
+      "tests_median": 68,
+      "chars_median": 17407.0,
+      "thinking": {
+        "no": 2,
+        "auto": 10,
+        "yes": 0
+      },
+      "think_seconds_median": 26.0,
+      "stability_range": {
+        "pass_rate": 0.0,
+        "mutation_score": 0.02,
+        "fault_detection": 0.0
+      },
+      "tests_total": 906,
+      "assertions_total": 1215,
+      "suites_with_failing_test": 0
+    },
+    "claude-opus-high": {
+      "n": 12,
+      "compiled_as_is": 12,
+      "repaired": 0,
+      "zero_wrong_oracle": 12,
+      "wrong_assertions_total": 0,
+      "pass_rate_median": 1.0,
+      "pass_rate_mean": 1.0,
+      "faults_detected": 36,
+      "faults_total": 36,
+      "mutation_median": 0.9924999999999999,
+      "mutation_asis_median": 0.9924999999999999,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.5940000000000001,
+      "tests_median": 89.5,
+      "chars_median": 19781.0,
+      "thinking": {
+        "no": 0,
+        "auto": 0,
+        "yes": 12
+      },
+      "think_seconds_median": 47.0,
+      "stability_range": {
+        "pass_rate": 0.0,
+        "mutation_score": 0.002,
+        "fault_detection": 0.0
+      },
+      "tests_total": 1216,
+      "assertions_total": 1482,
+      "suites_with_failing_test": 0
+    },
+    "deepseek-think": {
+      "n": 12,
+      "compiled_as_is": 11,
+      "repaired": 0,
+      "zero_wrong_oracle": 8,
+      "wrong_assertions_total": 4,
+      "pass_rate_median": 1.0,
+      "pass_rate_mean": 0.993,
+      "faults_detected": 28,
+      "faults_total": 36,
+      "mutation_median": 0.97,
+      "mutation_asis_median": 0.97,
+      "branch_median": 1.0,
+      "line_median": 1.0,
+      "smelly_median": 0.49350000000000005,
+      "tests_median": 46,
+      "chars_median": 11756.0,
+      "thinking": {
+        "no": 0,
+        "auto": 0,
+        "yes": 12
+      },
+      "think_seconds_median": 26.0,
+      "stability_range": {
+        "pass_rate": 0.01,
+        "mutation_score": 0.003,
+        "fault_detection": 0.067
+      },
+      "tests_total": 566,
+      "assertions_total": 899,
+      "suites_with_failing_test": 3
+    }
+  },
+  "faults": [
+    {
+      "id": "EE-F1",
+      "subject": "ExpressionEvaluator",
+      "description": "'^' evaluated left-to-right: 2^3^2 = 64 instead of 512",
+      "detected": 17,
+      "total": 17,
+      "missed_by": []
+    },
+    {
+      "id": "EE-F2",
+      "subject": "ExpressionEvaluator",
+      "description": "unary minus binds tighter than '^': -2^2 = 4 instead of -4",
+      "detected": 17,
+      "total": 17,
+      "missed_by": []
+    },
+    {
+      "id": "EE-F3",
+      "subject": "ExpressionEvaluator",
+      "description": "'%' uses floorMod: -7 % 3 = 2 instead of -1",
+      "detected": 17,
+      "total": 17,
+      "missed_by": []
+    },
+    {
+      "id": "LRU-F1",
+      "subject": "LruCache",
+      "description": "containsKey() refreshes recency, changing which entry is evicted",
+      "detected": 18,
+      "total": 18,
+      "missed_by": []
+    },
+    {
+      "id": "LRU-F2",
+      "subject": "LruCache",
+      "description": "put() on an existing key updates the value but not the recency",
+      "detected": 18,
+      "total": 18,
+      "missed_by": []
+    },
+    {
+      "id": "LRU-F3",
+      "subject": "LruCache",
+      "description": "resize() evicts one entry too many (> became >=)",
+      "detected": 18,
+      "total": 18,
+      "missed_by": []
+    },
+    {
+      "id": "TB-F1",
+      "subject": "TokenBucketRateLimiter",
+      "description": "refill resets the reference time to now, losing partial-period remainder",
+      "detected": 17,
+      "total": 18,
+      "missed_by": [
+        "deepseek-think"
+      ]
+    },
+    {
+      "id": "TB-F2",
+      "subject": "TokenBucketRateLimiter",
+      "description": "a failed tryAcquire drains the remaining tokens (not all-or-nothing)",
+      "detected": 18,
+      "total": 18,
+      "missed_by": []
+    },
+    {
+      "id": "TB-F3",
+      "subject": "TokenBucketRateLimiter",
+      "description": "permits == capacity is rejected (> became >=)",
+      "detected": 18,
+      "total": 18,
+      "missed_by": []
+    },
+    {
+      "id": "BA-F1",
+      "subject": "BankAccount",
+      "description": "balance cannot reach exactly -overdraftLimit (< became <=)",
+      "detected": 16,
+      "total": 16,
+      "missed_by": []
+    },
+    {
+      "id": "BA-F2",
+      "subject": "BankAccount",
+      "description": "transfer to a CLOSED account debits the sender before failing",
+      "detected": 16,
+      "total": 16,
+      "missed_by": []
+    },
+    {
+      "id": "BA-F3",
+      "subject": "BankAccount",
+      "description": "the daily withdrawal total never resets on a new day",
+      "detected": 13,
+      "total": 16,
+      "missed_by": [
+        "chatgpt",
+        "deepseek"
+      ]
+    },
+    {
+      "id": "TW-F1",
+      "subject": "TextWrapper",
+      "description": "long words are broken into pieces of width-1 instead of width",
+      "detected": 8,
+      "total": 17,
+      "missed_by": [
+        "chatgpt",
+        "claude-haiku",
+        "claude-sonnet",
+        "deepseek",
+        "deepseek-think"
+      ]
+    },
+    {
+      "id": "TW-F2",
+      "subject": "TextWrapper",
+      "description": "justify() gives the extra spaces to the right-most gaps instead of the left",
+      "detected": 10,
+      "total": 17,
+      "missed_by": [
+        "chatgpt",
+        "claude-haiku",
+        "deepseek",
+        "gemini"
+      ]
+    },
+    {
+      "id": "TW-F3",
+      "subject": "TextWrapper",
+      "description": "truncate() ignores the ellipsis length, so the result is too long",
+      "detected": 17,
+      "total": 17,
+      "missed_by": []
+    },
+    {
+      "id": "SC-F1",
+      "subject": "ShippingCostCalculator",
+      "description": "rounds HALF_UP instead of HALF_EVEN (differs only on exact ties, e.g. INTERNATIONAL 7.5 kg SHIP10)",
+      "detected": 5,
+      "total": 18,
+      "missed_by": [
+        "chatgpt",
+        "claude-haiku",
+        "claude-sonnet",
+        "deepseek",
+        "deepseek-think",
+        "gemini",
+        "llama"
+      ]
+    },
+    {
+      "id": "SC-F2",
+      "subject": "ShippingCostCalculator",
+      "description": "free shipping requires subtotal > 75.00 instead of >= 75.00",
+      "detected": 18,
+      "total": 18,
+      "missed_by": []
+    },
+    {
+      "id": "SC-F3",
+      "subject": "ShippingCostCalculator",
+      "description": "fuel surcharge applied before the promo code (matters for FLAT3)",
+      "detected": 16,
+      "total": 18,
+      "missed_by": [
+        "chatgpt"
+      ]
+    }
+  ],
+  "eq3": [
+    {
+      "less": "claude-opus",
+      "more": "claude-opus-high",
+      "metrics": {
+        "pass_rate": {
+          "more_median": 1.0,
+          "less_median": 1.0,
+          "a12_more_vs_less": 0.5
+        },
+        "mutation_score": {
+          "more_median": 0.9924999999999999,
+          "less_median": 0.985,
+          "a12_more_vs_less": 0.545
+        },
+        "fault_detection": {
+          "more_median": 1.0,
+          "less_median": 1.0,
+          "a12_more_vs_less": 0.5
+        },
+        "smelly_test_ratio": {
+          "more_median": 0.5940000000000001,
+          "less_median": 0.6205,
+          "a12_more_vs_less": 0.611
+        }
+      }
+    },
+    {
+      "less": "deepseek",
+      "more": "deepseek-think",
+      "metrics": {
+        "pass_rate": {
+          "more_median": 1.0,
+          "less_median": 1.0,
+          "a12_more_vs_less": 0.62
+        },
+        "mutation_score": {
+          "more_median": 0.97,
+          "less_median": 0.971,
+          "a12_more_vs_less": 0.599
+        },
+        "fault_detection": {
+          "more_median": 1.0,
+          "less_median": 1.0,
+          "a12_more_vs_less": 0.541
+        },
+        "smelly_test_ratio": {
+          "more_median": 0.49350000000000005,
+          "less_median": 0.3925,
+          "a12_more_vs_less": 0.597
+        }
+      }
+    }
+  ],
+  "sensitivity": {
+    "chatgpt": {
+      "n_without_auto": 12,
+      "fault_detection_median": 0.8335,
+      "pass_rate_median": 0.955
+    },
+    "gemini": {
+      "n_without_auto": 12,
+      "fault_detection_median": 1.0,
+      "pass_rate_median": 1.0
+    },
+    "llama": {
+      "n_without_auto": 0,
+      "fault_detection_median": null,
+      "pass_rate_median": null
+    },
+    "deepseek": {
+      "n_without_auto": 11,
+      "fault_detection_median": 1.0,
+      "pass_rate_median": 1.0
+    },
+    "claude-sonnet": {
+      "n_without_auto": 5,
+      "fault_detection_median": 1.0,
+      "pass_rate_median": 0.984
+    }
+  },
+  "per_run": {
+    "chatgpt": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 374,
+        "failing_tests": 39,
+        "suites_with_failing_test": 6,
+        "faults_detected": 13,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 363,
+        "failing_tests": 35,
+        "suites_with_failing_test": 6,
+        "faults_detected": 13,
+        "faults_total": 18
+      }
+    },
+    "gemini": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 255,
+        "failing_tests": 5,
+        "suites_with_failing_test": 2,
+        "faults_detected": 16,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 243,
+        "failing_tests": 8,
+        "suites_with_failing_test": 2,
+        "faults_detected": 16,
+        "faults_total": 18
+      }
+    },
+    "llama": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 293,
+        "failing_tests": 7,
+        "suites_with_failing_test": 3,
+        "faults_detected": 18,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 5,
+        "tests": 260,
+        "failing_tests": 8,
+        "suites_with_failing_test": 3,
+        "faults_detected": 14,
+        "faults_total": 18
+      }
+    },
+    "deepseek": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 351,
+        "failing_tests": 7,
+        "suites_with_failing_test": 3,
+        "faults_detected": 14,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 5,
+        "tests": 262,
+        "failing_tests": 6,
+        "suites_with_failing_test": 2,
+        "faults_detected": 12,
+        "faults_total": 18
+      }
+    },
+    "claude-sonnet": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 437,
+        "failing_tests": 6,
+        "suites_with_failing_test": 4,
+        "faults_detected": 16,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 453,
+        "failing_tests": 2,
+        "suites_with_failing_test": 2,
+        "faults_detected": 16,
+        "faults_total": 18
+      }
+    },
+    "claude-haiku": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 319,
+        "failing_tests": 9,
+        "suites_with_failing_test": 2,
+        "faults_detected": 16,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 346,
+        "failing_tests": 6,
+        "suites_with_failing_test": 4,
+        "faults_detected": 16,
+        "faults_total": 18
+      }
+    },
+    "claude-opus": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 502,
+        "failing_tests": 0,
+        "suites_with_failing_test": 0,
+        "faults_detected": 18,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 5,
+        "tests": 404,
+        "failing_tests": 0,
+        "suites_with_failing_test": 0,
+        "faults_detected": 15,
+        "faults_total": 18
+      }
+    },
+    "claude-opus-high": {
+      "run1": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 607,
+        "failing_tests": 0,
+        "suites_with_failing_test": 0,
+        "faults_detected": 18,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 609,
+        "failing_tests": 0,
+        "suites_with_failing_test": 0,
+        "faults_detected": 18,
+        "faults_total": 18
+      }
+    },
+    "deepseek-think": {
+      "run1": {
+        "suites": 6,
+        "compiled": 5,
+        "tests": 266,
+        "failing_tests": 2,
+        "suites_with_failing_test": 1,
+        "faults_detected": 12,
+        "faults_total": 18
+      },
+      "run2": {
+        "suites": 6,
+        "compiled": 6,
+        "tests": 300,
+        "failing_tests": 2,
+        "suites_with_failing_test": 2,
+        "faults_detected": 16,
+        "faults_total": 18
+      }
+    }
+  },
+  "organization": {
+    "chatgpt": {
+      "suites": 12,
+      "suites_with_nested": 0,
+      "display_name_ratio": 0.0,
+      "parameterized_ratio": 0.058,
+      "duplicate_tests": 4,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 6.0
+    },
+    "gemini": {
+      "suites": 12,
+      "suites_with_nested": 8,
+      "display_name_ratio": 0.663,
+      "parameterized_ratio": 0.134,
+      "duplicate_tests": 0,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.0
+    },
+    "llama": {
+      "suites": 12,
+      "suites_with_nested": 0,
+      "display_name_ratio": 0.085,
+      "parameterized_ratio": 0.056,
+      "duplicate_tests": 3,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.0
+    },
+    "deepseek": {
+      "suites": 12,
+      "suites_with_nested": 4,
+      "display_name_ratio": 0.0,
+      "parameterized_ratio": 0.07,
+      "duplicate_tests": 2,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.0
+    },
+    "claude-sonnet": {
+      "suites": 12,
+      "suites_with_nested": 0,
+      "display_name_ratio": 0.001,
+      "parameterized_ratio": 0.074,
+      "duplicate_tests": 2,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.0
+    },
+    "claude-haiku": {
+      "suites": 12,
+      "suites_with_nested": 1,
+      "display_name_ratio": 0.333,
+      "parameterized_ratio": 0.063,
+      "duplicate_tests": 1,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.0
+    },
+    "claude-opus": {
+      "suites": 12,
+      "suites_with_nested": 12,
+      "display_name_ratio": 0.0,
+      "parameterized_ratio": 0.131,
+      "duplicate_tests": 0,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.5
+    },
+    "claude-opus-high": {
+      "suites": 12,
+      "suites_with_nested": 11,
+      "display_name_ratio": 0.09,
+      "parameterized_ratio": 0.157,
+      "duplicate_tests": 0,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.0
+    },
+    "deepseek-think": {
+      "suites": 12,
+      "suites_with_nested": 5,
+      "display_name_ratio": 0.283,
+      "parameterized_ratio": 0.113,
+      "duplicate_tests": 1,
+      "no_assert_tests": 0,
+      "generic_names": 0,
+      "name_words_median": 5.0
+    }
+  },
+  "mutants_per_subject": {
+    "BankAccount": 69.0,
+    "ExpressionEvaluator": 141,
+    "LruCache": 52.0,
+    "ShippingCostCalculator": 42.0,
+    "TextWrapper": 67,
+    "TokenBucketRateLimiter": 56.0
+  }
+}

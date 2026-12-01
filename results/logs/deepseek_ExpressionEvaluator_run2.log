@@ -1,0 +1,55 @@
+$ mvnw clean test jacoco:report -Dmaven.test.failure.ignore=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ junit-eval-v2 ---
+[INFO] Deleting <repo>\junit-eval\target
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] argLine set to -javaagent:C:\\Users\\luole\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=E:\\Study\\NEU_Courses\\INFO7945\\v2\\junit-eval\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /<repo>/junit-eval/src/test/java/edu/neu/testgen/ExpressionEvaluatorTest.java:[117,36] 无法将类 edu.neu.testgen.ExpressionEvaluator中的方法 evaluate应用到给定类型;
+  需要: java.lang.String
+  找到:    java.lang.String,java.util.Map<java.lang.String,java.lang.Long>
+  原因: 实际参数列表和形式参数列表长度不同
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.554 s
+[INFO] Finished at: 2026-10-12T00:56:26-04:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:testCompile (default-testCompile) on project junit-eval-v2: Compilation failure
+[ERROR] /<repo>/junit-eval/src/test/java/edu/neu/testgen/ExpressionEvaluatorTest.java:[117,36] 无法将类 edu.neu.testgen.ExpressionEvaluator中的方法 evaluate应用到给定类型;
+[ERROR]   需要: java.lang.String
+[ERROR]   找到:    java.lang.String,java.util.Map<java.lang.String,java.lang.Long>
+[ERROR]   原因: 实际参数列表和形式参数列表长度不同
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+

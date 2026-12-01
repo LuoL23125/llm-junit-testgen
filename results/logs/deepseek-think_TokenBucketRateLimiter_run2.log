@@ -1,0 +1,681 @@
+$ mvnw clean test jacoco:report -Dmaven.test.failure.ignore=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ junit-eval-v2 ---
+[INFO] Deleting <repo>\junit-eval\target
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] argLine set to -javaagent:C:\\Users\\luole\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=E:\\Study\\NEU_Courses\\INFO7945\\v2\\junit-eval\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] Running nanosUntilAvailable
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in nanosUntilAvailable
+[INFO] Running Refill
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in Refill
+[INFO] Running tryAcquire
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in tryAcquire
+[INFO] Running Construction
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in Construction
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.215 s -- in edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.15:report (default-cli) @ junit-eval-v2 ---
+[INFO] Loading execution data file <repo>\junit-eval\target\jacoco.exec
+[INFO] Analyzed bundle 'junit-eval-v2' with 12 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.262 s
+[INFO] Finished at: 2026-10-12T00:59:57-04:00
+[INFO] ------------------------------------------------------------------------
+
+$ mvnw surefire:test -Dmaven.test.failure.ignore=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-cli) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] Running nanosUntilAvailable
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in nanosUntilAvailable
+[INFO] Running Refill
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in Refill
+[INFO] Running tryAcquire
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in tryAcquire
+[INFO] Running Construction
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in Construction
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.193 s -- in edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.296 s
+[INFO] Finished at: 2026-10-12T01:00:00-04:00
+[INFO] ------------------------------------------------------------------------
+
+$ mvnw surefire:test -Dmaven.test.failure.ignore=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-cli) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] Running nanosUntilAvailable
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 s -- in nanosUntilAvailable
+[INFO] Running Refill
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in Refill
+[INFO] Running tryAcquire
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in tryAcquire
+[INFO] Running Construction
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s -- in Construction
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.176 s -- in edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.251 s
+[INFO] Finished at: 2026-10-12T01:00:02-04:00
+[INFO] ------------------------------------------------------------------------
+
+
+=== seeded fault TB-F1: refill resets the reference time to now, losing partial-period remainder
+$ mvnw test -Dmaven.test.failure.ignore=true -Djacoco.skip=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] argLine set to empty
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] Running nanosUntilAvailable
+[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.078 s <<< FAILURE! -- in nanosUntilAvailable
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.subtractsTimeAlreadyElapsedInCurrentPeriod -- Time elapsed: 0.008 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <350> but was: <400>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:166)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:161)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:632)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$NanosUntilAvailable.subtractsTimeAlreadyElapsedInCurrentPeriod(TokenBucketRateLimiterTest.java:295)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running Refill
+[ERROR] Tests run: 7, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.013 s <<< FAILURE! -- in Refill
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.keepsLeftoverTimeFromPartialPeriod -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:166)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:161)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:632)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.keepsLeftoverTimeFromPartialPeriod(TokenBucketRateLimiterTest.java:204)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running tryAcquire
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in tryAcquire
+[INFO] Running Construction
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s -- in Construction
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.195 s -- in edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   TokenBucketRateLimiterTest.keepsLeftoverTimeFromPartialPeriod expected: <1> but was: <0>
+[ERROR]   TokenBucketRateLimiterTest.subtractsTimeAlreadyElapsedInCurrentPeriod expected: <350> but was: <400>
+[INFO] 
+[ERROR] Tests run: 38, Failures: 2, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.483 s
+[INFO] Finished at: 2026-10-12T01:00:06-04:00
+[INFO] ------------------------------------------------------------------------
+
+
+=== seeded fault TB-F2: a failed tryAcquire drains the remaining tokens (not all-or-nothing)
+$ mvnw test -Dmaven.test.failure.ignore=true -Djacoco.skip=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] argLine set to empty
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] Running nanosUntilAvailable
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.074 s -- in nanosUntilAvailable
+[INFO] Running Refill
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in Refill
+[INFO] Running tryAcquire
+[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.036 s <<< FAILURE! -- in tryAcquire
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.isAllOrNothingWhenInsufficientTokens -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <2> but was: <0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:166)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:161)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:632)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$TryAcquire.isAllOrNothingWhenInsufficientTokens(TokenBucketRateLimiterTest.java:123)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running Construction
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in Construction
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.213 s -- in edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   TokenBucketRateLimiterTest.isAllOrNothingWhenInsufficientTokens expected: <2> but was: <0>
+[INFO] 
+[ERROR] Tests run: 38, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.720 s
+[INFO] Finished at: 2026-10-12T01:00:11-04:00
+[INFO] ------------------------------------------------------------------------
+
+
+=== seeded fault TB-F3: permits == capacity is rejected (> became >=)
+$ mvnw test -Dmaven.test.failure.ignore=true -Djacoco.skip=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] argLine set to empty
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] Running nanosUntilAvailable
+[ERROR] Tests run: 9, Failures: 0, Errors: 5, Skipped: 0, Time elapsed: 0.074 s <<< FAILURE! -- in nanosUntilAvailable
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.accountsForMultiplePeriods -- Time elapsed: 0.008 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 10: 10
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$NanosUntilAvailable.accountsForMultiplePeriods(TokenBucketRateLimiterTest.java:280)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.subtractsTimeAlreadyElapsedInCurrentPeriod -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 10: 10
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$NanosUntilAvailable.subtractsTimeAlreadyElapsedInCurrentPeriod(TokenBucketRateLimiterTest.java:287)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.zeroWhenTokensAreAlreadyAvailable -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 5: 5
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.nanosUntilAvailable(TokenBucketRateLimiter.java:97)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$NanosUntilAvailable.zeroWhenTokensAreAlreadyAvailable(TokenBucketRateLimiterTest.java:267)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.oneFullPeriodWhenEmptyAndOnePermitRequested -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 10: 10
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$NanosUntilAvailable.oneFullPeriodWhenEmptyAndOnePermitRequested(TokenBucketRateLimiterTest.java:273)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.zeroAfterWaitingForRefill -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 3: 3
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$NanosUntilAvailable.zeroAfterWaitingForRefill(TokenBucketRateLimiterTest.java:301)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running Refill
+[ERROR] Tests run: 7, Failures: 0, Errors: 7, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in Refill
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.noRefillBeforeOneFullPeriod -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 10: 10
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.noRefillBeforeOneFullPeriod(TokenBucketRateLimiterTest.java:175)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.neverExceedsCapacity -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 5: 5
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.neverExceedsCapacity(TokenBucketRateLimiterTest.java:210)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.saturatesWhenVeryLongTimePasses -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 10: 10
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.saturatesWhenVeryLongTimePasses(TokenBucketRateLimiterTest.java:222)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.refillsOneBatchPerElapsedPeriod -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 10: 10
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.refillsOneBatchPerElapsedPeriod(TokenBucketRateLimiterTest.java:187)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.keepsLeftoverTimeFromPartialPeriod -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 10: 10
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.keepsLeftoverTimeFromPartialPeriod(TokenBucketRateLimiterTest.java:196)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.refillOccursLazilyInsideTryAcquire -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 4: 4
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.refillOccursLazilyInsideTryAcquire(TokenBucketRateLimiterTest.java:246)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.doesNotRefillWhenClockMovesBackwards -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 5: 5
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$Refill.doesNotRefillWhenClockMovesBackwards(TokenBucketRateLimiterTest.java:231)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running tryAcquire
+[ERROR] Tests run: 10, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.029 s <<< FAILURE! -- in tryAcquire
+[ERROR] edu.neu.testgen.TokenBucketRateLimiterTest.acquiresUpToCapacityExactly -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalArgumentException: permits must be between 1 and 5: 5
+	at edu.neu.testgen.TokenBucketRateLimiter.checkPermits(TokenBucketRateLimiter.java:114)
+	at edu.neu.testgen.TokenBucketRateLimiter.tryAcquire(TokenBucketRateLimiter.java:75)
+	at edu.neu.testgen.TokenBucketRateLimiterTest$TryAcquire.acquiresUpToCapacityExactly(TokenBucketRateLimiterTest.java:112)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running Construction
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in Construction
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.197 s -- in edu.neu.testgen.TokenBucketRateLimiterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   TokenBucketRateLimiterTest.accountsForMultiplePeriods » IllegalArgument permits must be between 1 and 10: 10
+[ERROR]   TokenBucketRateLimiterTest.acquiresUpToCapacityExactly » IllegalArgument permits must be between 1 and 5: 5
+[ERROR]   TokenBucketRateLimiterTest.doesNotRefillWhenClockMovesBackwards » IllegalArgument permits must be between 1 and 5: 5
+[ERROR]   TokenBucketRateLimiterTest.keepsLeftoverTimeFromPartialPeriod » IllegalArgument permits must be between 1 and 10: 10
+[ERROR]   TokenBucketRateLimiterTest.neverExceedsCapacity » IllegalArgument permits must be between 1 and 5: 5
+[ERROR]   TokenBucketRateLimiterTest.noRefillBeforeOneFullPeriod » IllegalArgument permits must be between 1 and 10: 10
+[ERROR]   TokenBucketRateLimiterTest.oneFullPeriodWhenEmptyAndOnePermitRequested » IllegalArgument permits must be between 1 and 10: 10
+[ERROR]   TokenBucketRateLimiterTest.refillOccursLazilyInsideTryAcquire » IllegalArgument permits must be between 1 and 4: 4
+[ERROR]   TokenBucketRateLimiterTest.refillsOneBatchPerElapsedPeriod » IllegalArgument permits must be between 1 and 10: 10
+[ERROR]   TokenBucketRateLimiterTest.saturatesWhenVeryLongTimePasses » IllegalArgument permits must be between 1 and 10: 10
+[ERROR]   TokenBucketRateLimiterTest.subtractsTimeAlreadyElapsedInCurrentPeriod » IllegalArgument permits must be between 1 and 10: 10
+[ERROR]   TokenBucketRateLimiterTest.zeroAfterWaitingForRefill » IllegalArgument permits must be between 1 and 3: 3
+[ERROR]   TokenBucketRateLimiterTest.zeroWhenTokensAreAlreadyAvailable » IllegalArgument permits must be between 1 and 5: 5
+[INFO] 
+[ERROR] Tests run: 38, Failures: 0, Errors: 13, Skipped: 0
+[INFO] 
+[ERROR] 
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.504 s
+[INFO] Finished at: 2026-10-12T01:00:15-04:00
+[INFO] ------------------------------------------------------------------------
+
+$ mvnw clean test-compile org.pitest:pitest-maven:mutationCoverage -DtargetClasses=edu.neu.testgen.TokenBucketRateLimiter* -DtargetTests=edu.neu.testgen.TokenBucketRateLimiterTest*
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ junit-eval-v2 ---
+[INFO] Deleting <repo>\junit-eval\target
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] argLine set to -javaagent:C:\\Users\\luole\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=E:\\Study\\NEU_Courses\\INFO7945\\v2\\junit-eval\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- pitest:1.30.0:mutationCoverage (default-cli) @ junit-eval-v2 ---
+[INFO] Root dir is : <repo>\junit-eval
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Log progress during mutation analysis
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Final field null assignment equivalent mutant filter
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found plugin : Basic test statistics
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Disable JaCoCo
+[INFO] Found shared classpath plugin : Normalise record attributes
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.14.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from <repo>\junit-eval\target\classes
+[INFO] Replacing properties in argLine -javaagent:C:\\Users\\luole\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=E:\\Study\\NEU_Courses\\INFO7945\\v2\\junit-eval\\target\\jacoco.exec
+01:00:19 PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+01:00:19 PIT >> INFO : Created 1 mutation test units in pre scan
+01:00:19 PIT >> INFO : Sending 5 test classes to minion
+01:00:19 PIT >> INFO : Sent tests to minion
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-01:00:20 PIT >> INFO : Calculated coverage in 0 seconds.
+01:00:20 PIT >> INFO : 0 tests took longer than 2000 ms
+01:00:20 PIT >> INFO : Slowest test ([engine:junit-jupiter]/[class:edu.neu.testgen.TokenBucketRateLimiterTest]/[nested-class:NanosUntilAvailable]/[test-template:rejectsPermitsOutsideRange(long)]/[test-template-invocation:#1]) took 15 ms
+01:00:20 PIT >> INFO : Largest test ([engine:junit-jupiter]/[class:edu.neu.testgen.TokenBucketRateLimiterTest]/[nested-class:TryAcquire]/[method:isAllOrNothingWhenInsufficientTokens()]) covered 48 blocks
+01:00:20 PIT >> INFO : Created 1 mutation test units
+/01:00:22 PIT >> INFO : Completed in 3 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+>> Generated 9 Killed 8 (89%)
+> KILLED 8 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 9 Killed 8 (89%)
+> KILLED 8 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+>> Generated 5 Killed 4 (80%)
+> KILLED 4 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+>> Generated 2 Killed 2 (100%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+>> Generated 9 Killed 9 (100%)
+> KILLED 9 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 17 Killed 14 (82%)
+> KILLED 14 SURVIVED 3 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+>> Generated 2 Killed 2 (100%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : < 1 second
+> build mutation tests : < 1 second
+> run mutation analysis : 2 seconds
+--------------------------------------------------------------------------------
+> Total  : 3 seconds
+--------------------------------------------------------------------------------
+> 0 tests took longer than 2000 ms
+> Slowest test ([engine:junit-jupiter]/[class:edu.neu.testgen.TokenBucketRateLimiterTest]/[nested-class:NanosUntilAvailable]/[test-template:rejectsPermitsOutsideRange(long)]/[test-template-invocation:#1]) took 15 ms
+> Largest test ([engine:junit-jupiter]/[class:edu.neu.testgen.TokenBucketRateLimiterTest]/[nested-class:TryAcquire]/[method:isAllOrNothingWhenInsufficientTokens()]) covered 48 blocks
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 46/46 (100%)
+>> 5 tests examined
+>> Generated 56 mutations Killed 50 (89%)
+>> Mutations with no coverage 0. Test strength 89%
+>> Ran 192 tests (3.43 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.273 s
+[INFO] Finished at: 2026-10-12T01:00:22-04:00
+[INFO] ------------------------------------------------------------------------
+

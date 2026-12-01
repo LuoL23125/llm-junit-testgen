@@ -1,0 +1,16 @@
+{
+  "_comment": "Experimental configurations (revised 2026-10-11 after the web-UI survey in ui_survey.md). Principle: EQ1/EQ2 use each product's default setting; EQ3 compares less vs more thinking within the same model. Log the model name shown in the UI for every chat.",
+  "runs_per_cell": 3,
+  "configs": [
+    {"id": "chatgpt",          "group": "EQ1",       "ui": "chatgpt.com",       "setting": "free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)"},
+    {"id": "gemini",           "group": "EQ1",       "ui": "gemini.google.com", "setting": "logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low"},
+    {"id": "llama",            "group": "EQ1",       "ui": "meta.ai",           "setting": "mode Instant (not Thinking)"},
+    {"id": "deepseek",         "group": "EQ1 + EQ3", "ui": "chat.deepseek.com", "setting": "DeepThink OFF, Search OFF"},
+    {"id": "claude-sonnet",    "group": "EQ1 + EQ2", "ui": "claude.ai",         "setting": "Sonnet 5.5, Effort Medium (default)"},
+    {"id": "claude-haiku",     "group": "EQ2",       "ui": "claude.ai",         "setting": "Haiku 5.5, Effort Medium (default)"},
+    {"id": "claude-opus",      "group": "EQ2 + EQ3", "ui": "claude.ai",         "setting": "Opus 5.5, Effort Medium (default)"},
+    {"id": "claude-opus-high", "group": "EQ3",       "ui": "claude.ai",         "setting": "Opus 5.5, Effort HIGH (thinking: yes)"},
+    {"id": "deepseek-think",   "group": "EQ3",       "ui": "chat.deepseek.com", "setting": "DeepThink ON, Search OFF (thinking: yes)"}
+  ],
+  "optional_configs": []
+}

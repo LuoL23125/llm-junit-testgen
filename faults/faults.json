@@ -1,0 +1,110 @@
+[
+  {
+    "id": "EE-F1", "subject": "ExpressionEvaluator", "kind": "logic",
+    "description": "'^' evaluated left-to-right: 2^3^2 = 64 instead of 512",
+    "find": "        if (accept('^')) {\n            long exponent = parseUnary();\n            return power(base, exponent);\n        }\n        return base;",
+    "replace": "        while (accept('^')) {\n            base = power(base, parsePrimary());\n        }\n        return base;"
+  },
+  {
+    "id": "EE-F2", "subject": "ExpressionEvaluator", "kind": "precedence",
+    "description": "unary minus binds tighter than '^': -2^2 = 4 instead of -4",
+    "find": "        if (accept('-')) {\n            return Math.negateExact(parseUnary());\n        }",
+    "replace": "        if (accept('-')) {\n            long negated = Math.negateExact(parsePrimary());\n            return accept('^') ? power(negated, parseUnary()) : negated;\n        }"
+  },
+  {
+    "id": "EE-F3", "subject": "ExpressionEvaluator", "kind": "semantics",
+    "description": "'%' uses floorMod: -7 % 3 = 2 instead of -1",
+    "find": "                value = value % divisor;",
+    "replace": "                value = Math.floorMod(value, divisor);"
+  },
+  {
+    "id": "LRU-F1", "subject": "LruCache", "kind": "state",
+    "description": "containsKey() refreshes recency, changing which entry is evicted",
+    "find": "        Objects.requireNonNull(key, \"key\");\n        return index.containsKey(key);",
+    "replace": "        Objects.requireNonNull(key, \"key\");\n        Node<K, V> found = index.get(key);\n        if (found != null) {\n            moveToMostRecent(found);\n        }\n        return found != null;"
+  },
+  {
+    "id": "LRU-F2", "subject": "LruCache", "kind": "state",
+    "description": "put() on an existing key updates the value but not the recency",
+    "find": "            node.value = value;\n            moveToMostRecent(node);\n            return previous;",
+    "replace": "            node.value = value;\n            return previous;"
+  },
+  {
+    "id": "LRU-F3", "subject": "LruCache", "kind": "boundary",
+    "description": "resize() evicts one entry too many (> became >=)",
+    "find": "        while (index.size() > capacity) {",
+    "replace": "        while (index.size() >= capacity) {"
+  },
+  {
+    "id": "TB-F1", "subject": "TokenBucketRateLimiter", "kind": "time",
+    "description": "refill resets the reference time to now, losing partial-period remainder",
+    "find": "        lastRefillNanos += periods * refillPeriodNanos;",
+    "replace": "        lastRefillNanos = now;"
+  },
+  {
+    "id": "TB-F2", "subject": "TokenBucketRateLimiter", "kind": "state",
+    "description": "a failed tryAcquire drains the remaining tokens (not all-or-nothing)",
+    "find": "        if (tokens < permits) {\n            return false;\n        }\n        tokens -= permits;",
+    "replace": "        if (tokens < permits) {\n            tokens = 0;\n            return false;\n        }\n        tokens -= permits;"
+  },
+  {
+    "id": "TB-F3", "subject": "TokenBucketRateLimiter", "kind": "boundary",
+    "description": "permits == capacity is rejected (> became >=)",
+    "find": "        if (permits < 1 || permits > capacity) {",
+    "replace": "        if (permits < 1 || permits >= capacity) {"
+  },
+  {
+    "id": "BA-F1", "subject": "BankAccount", "kind": "boundary",
+    "description": "balance cannot reach exactly -overdraftLimit (< became <=)",
+    "find": "        if (newBalance < -overdraftLimitCents) {",
+    "replace": "        if (newBalance <= -overdraftLimitCents) {"
+  },
+  {
+    "id": "BA-F2", "subject": "BankAccount", "kind": "atomicity",
+    "description": "transfer to a CLOSED account debits the sender before failing",
+    "find": "        target.requireCanReceive();\n        debit(TransactionType.TRANSFER_OUT, cents);",
+    "replace": "        debit(TransactionType.TRANSFER_OUT, cents);\n        target.requireCanReceive();"
+  },
+  {
+    "id": "BA-F3", "subject": "BankAccount", "kind": "time",
+    "description": "the daily withdrawal total never resets on a new day",
+    "find": "        if (!today.equals(withdrawalDay)) {\n            withdrawalDay = today;\n            withdrawnTodayCents = 0;\n        }",
+    "replace": "        if (withdrawalDay == null) {\n            withdrawalDay = today;\n        }"
+  },
+  {
+    "id": "TW-F1", "subject": "TextWrapper", "kind": "boundary",
+    "description": "long words are broken into pieces of width-1 instead of width",
+    "find": "                lines.add(word.substring(0, width));\n                word = word.substring(width);",
+    "replace": "                lines.add(word.substring(0, width - 1));\n                word = word.substring(width - 1);"
+  },
+  {
+    "id": "TW-F2", "subject": "TextWrapper", "kind": "logic",
+    "description": "justify() gives the extra spaces to the right-most gaps instead of the left",
+    "find": "            int spaces = base + (g < extra ? 1 : 0);",
+    "replace": "            int spaces = base + (g >= gaps - extra ? 1 : 0);"
+  },
+  {
+    "id": "TW-F3", "subject": "TextWrapper", "kind": "boundary",
+    "description": "truncate() ignores the ellipsis length, so the result is too long",
+    "find": "        return s.substring(0, maxLength - ellipsis.length()) + ellipsis;",
+    "replace": "        return s.substring(0, maxLength) + ellipsis;"
+  },
+  {
+    "id": "SC-F1", "subject": "ShippingCostCalculator", "kind": "rounding",
+    "description": "rounds HALF_UP instead of HALF_EVEN (differs only on exact ties, e.g. INTERNATIONAL 7.5 kg SHIP10)",
+    "find": "        return cost.setScale(2, RoundingMode.HALF_EVEN);",
+    "replace": "        return cost.setScale(2, RoundingMode.HALF_UP);"
+  },
+  {
+    "id": "SC-F2", "subject": "ShippingCostCalculator", "kind": "boundary",
+    "description": "free shipping requires subtotal > 75.00 instead of >= 75.00",
+    "find": "                && orderSubtotal.compareTo(FREE_SHIPPING_THRESHOLD) >= 0) {",
+    "replace": "                && orderSubtotal.compareTo(FREE_SHIPPING_THRESHOLD) > 0) {"
+  },
+  {
+    "id": "SC-F3", "subject": "ShippingCostCalculator", "kind": "order",
+    "description": "fuel surcharge applied before the promo code (matters for FLAT3)",
+    "find": "        if (\"SHIP10\".equals(promoCode)) {\n            cost = cost.multiply(SHIP10_FACTOR);\n        } else if (\"FLAT3\".equals(promoCode)) {\n            cost = cost.subtract(FLAT3_AMOUNT).max(BigDecimal.ZERO);\n        }\n        cost = cost.multiply(FUEL_FACTOR);",
+    "replace": "        cost = cost.multiply(FUEL_FACTOR);\n        if (\"SHIP10\".equals(promoCode)) {\n            cost = cost.multiply(SHIP10_FACTOR);\n        } else if (\"FLAT3\".equals(promoCode)) {\n            cost = cost.subtract(FLAT3_AMOUNT).max(BigDecimal.ZERO);\n        }"
+  }
+]

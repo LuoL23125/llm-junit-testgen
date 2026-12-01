@@ -1,0 +1,2383 @@
+$ mvnw clean test jacoco:report -Dmaven.test.failure.ignore=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ junit-eval-v2 ---
+[INFO] Deleting <repo>\junit-eval\target
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] argLine set to -javaagent:C:\\Users\\luole\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=E:\\Study\\NEU_Courses\\INFO7945\\v2\\junit-eval\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0, Time elapsed: 0.219 s <<< FAILURE! -- in edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge -- Time elapsed: 0.038 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge(ShippingCostCalculatorTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.72> but was: <5.82>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted(ShippingCostCalculatorTest.java:155)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted(ShippingCostCalculatorTest.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <22.41> but was: <18.49>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions(ShippingCostCalculatorTest.java:267)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3.38> but was: <3.33>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders(ShippingCostCalculatorTest.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <2.70>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost(ShippingCostCalculatorTest.java:70)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <42.64> but was: <41.18>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge(ShippingCostCalculatorTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.94> but was: <6.55>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder(ShippingCostCalculatorTest.java:261)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior(ShippingCostCalculatorTest.java:249)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <24.88> but was: <25.48>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <7.50> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket(ShippingCostCalculatorTest.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.85> but was: <5.80>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable(ShippingCostCalculatorTest.java:94)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(String)[1] -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(ShippingCostCalculatorTest.java:200)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.accept(ReferencePipeline.java:293)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:34)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <38.38> but was: <37.63>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge(ShippingCostCalculatorTest.java:255)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <49.92> but was: <53.04>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted(ShippingCostCalculatorTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders(ShippingCostCalculatorTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo:40->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior:249->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo:34->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder:261->assertQuote:28 expected: <6.94> but was: <6.55>
+[ERROR]   ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge:52->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge:64->assertQuote:28 expected: <3.38> but was: <3.33>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost:70->assertQuote:28 expected: <0.00> but was: <2.70>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders:106->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders:100->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions:267->assertQuote:28 expected: <22.41> but was: <18.49>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo:46->assertQuote:28 expected: <24.88> but was: <25.48>
+[ERROR]   ShippingCostCalculatorTest.maximumWeightIsAccepted:149->assertQuote:28 expected: <49.92> but was: <53.04>
+[ERROR]   ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted:155->assertQuote:28 expected: <5.72> but was: <5.82>
+[ERROR]   ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount:200->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge:255->assertQuote:28 expected: <38.38> but was: <37.63>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge:58->assertQuote:28 expected: <5.85> but was: <5.80>
+[ERROR]   ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable:94->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket:131->assertQuote:28 expected: <7.50> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge:143->assertQuote:28 expected: <42.64> but was: <41.18>
+[ERROR]   ShippingCostCalculatorTest.zeroSubtotalIsAccepted:177->assertQuote:28 expected: <6.25> but was: <6.45>
+[INFO] 
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] 
+[INFO] --- jacoco:0.8.15:report (default-cli) @ junit-eval-v2 ---
+[INFO] Loading execution data file <repo>\junit-eval\target\jacoco.exec
+[INFO] Analyzed bundle 'junit-eval-v2' with 12 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.784 s
+[INFO] Finished at: 2026-10-11T22:09:18-04:00
+[INFO] ------------------------------------------------------------------------
+
+$ mvnw surefire:test -Dmaven.test.failure.ignore=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-cli) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0, Time elapsed: 0.179 s <<< FAILURE! -- in edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge -- Time elapsed: 0.028 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge(ShippingCostCalculatorTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.72> but was: <5.82>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted(ShippingCostCalculatorTest.java:155)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted(ShippingCostCalculatorTest.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <22.41> but was: <18.49>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions(ShippingCostCalculatorTest.java:267)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3.38> but was: <3.33>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders(ShippingCostCalculatorTest.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <2.70>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost(ShippingCostCalculatorTest.java:70)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <42.64> but was: <41.18>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge(ShippingCostCalculatorTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.94> but was: <6.55>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder(ShippingCostCalculatorTest.java:261)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior(ShippingCostCalculatorTest.java:249)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <24.88> but was: <25.48>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <7.50> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket(ShippingCostCalculatorTest.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.85> but was: <5.80>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable(ShippingCostCalculatorTest.java:94)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(String)[1] -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(ShippingCostCalculatorTest.java:200)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.accept(ReferencePipeline.java:293)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:34)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <38.38> but was: <37.63>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge(ShippingCostCalculatorTest.java:255)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <49.92> but was: <53.04>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted(ShippingCostCalculatorTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders(ShippingCostCalculatorTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo:40->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior:249->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo:34->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder:261->assertQuote:28 expected: <6.94> but was: <6.55>
+[ERROR]   ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge:52->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge:64->assertQuote:28 expected: <3.38> but was: <3.33>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost:70->assertQuote:28 expected: <0.00> but was: <2.70>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders:106->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders:100->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions:267->assertQuote:28 expected: <22.41> but was: <18.49>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo:46->assertQuote:28 expected: <24.88> but was: <25.48>
+[ERROR]   ShippingCostCalculatorTest.maximumWeightIsAccepted:149->assertQuote:28 expected: <49.92> but was: <53.04>
+[ERROR]   ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted:155->assertQuote:28 expected: <5.72> but was: <5.82>
+[ERROR]   ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount:200->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge:255->assertQuote:28 expected: <38.38> but was: <37.63>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge:58->assertQuote:28 expected: <5.85> but was: <5.80>
+[ERROR]   ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable:94->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket:131->assertQuote:28 expected: <7.50> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge:143->assertQuote:28 expected: <42.64> but was: <41.18>
+[ERROR]   ShippingCostCalculatorTest.zeroSubtotalIsAccepted:177->assertQuote:28 expected: <6.25> but was: <6.45>
+[INFO] 
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.165 s
+[INFO] Finished at: 2026-10-11T22:09:20-04:00
+[INFO] ------------------------------------------------------------------------
+
+$ mvnw surefire:test -Dmaven.test.failure.ignore=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-cli) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0, Time elapsed: 0.168 s <<< FAILURE! -- in edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge -- Time elapsed: 0.025 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge(ShippingCostCalculatorTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.72> but was: <5.82>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted(ShippingCostCalculatorTest.java:155)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted(ShippingCostCalculatorTest.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <22.41> but was: <18.49>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions(ShippingCostCalculatorTest.java:267)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3.38> but was: <3.33>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders(ShippingCostCalculatorTest.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <2.70>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost(ShippingCostCalculatorTest.java:70)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <42.64> but was: <41.18>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge(ShippingCostCalculatorTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.94> but was: <6.55>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder(ShippingCostCalculatorTest.java:261)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior(ShippingCostCalculatorTest.java:249)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <24.88> but was: <25.48>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <7.50> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket(ShippingCostCalculatorTest.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.85> but was: <5.80>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable(ShippingCostCalculatorTest.java:94)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(String)[1] -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(ShippingCostCalculatorTest.java:200)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.accept(ReferencePipeline.java:293)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:34)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <38.38> but was: <37.63>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge(ShippingCostCalculatorTest.java:255)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <49.92> but was: <53.04>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted(ShippingCostCalculatorTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders(ShippingCostCalculatorTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo:40->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior:249->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo:34->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder:261->assertQuote:28 expected: <6.94> but was: <6.55>
+[ERROR]   ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge:52->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge:64->assertQuote:28 expected: <3.38> but was: <3.33>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost:70->assertQuote:28 expected: <0.00> but was: <2.70>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders:106->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders:100->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions:267->assertQuote:28 expected: <22.41> but was: <18.49>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo:46->assertQuote:28 expected: <24.88> but was: <25.48>
+[ERROR]   ShippingCostCalculatorTest.maximumWeightIsAccepted:149->assertQuote:28 expected: <49.92> but was: <53.04>
+[ERROR]   ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted:155->assertQuote:28 expected: <5.72> but was: <5.82>
+[ERROR]   ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount:200->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge:255->assertQuote:28 expected: <38.38> but was: <37.63>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge:58->assertQuote:28 expected: <5.85> but was: <5.80>
+[ERROR]   ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable:94->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket:131->assertQuote:28 expected: <7.50> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge:143->assertQuote:28 expected: <42.64> but was: <41.18>
+[ERROR]   ShippingCostCalculatorTest.zeroSubtotalIsAccepted:177->assertQuote:28 expected: <6.25> but was: <6.45>
+[INFO] 
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.152 s
+[INFO] Finished at: 2026-10-11T22:09:23-04:00
+[INFO] ------------------------------------------------------------------------
+
+
+=== seeded fault SC-F1: rounds HALF_UP instead of HALF_EVEN (differs only on exact ties, e.g. INTERNATIONAL 7.5 kg SHIP10)
+$ mvnw test -Dmaven.test.failure.ignore=true -Djacoco.skip=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] argLine set to empty
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0, Time elapsed: 0.176 s <<< FAILURE! -- in edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge -- Time elapsed: 0.029 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge(ShippingCostCalculatorTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.72> but was: <5.82>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted(ShippingCostCalculatorTest.java:155)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted(ShippingCostCalculatorTest.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <22.41> but was: <18.49>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions(ShippingCostCalculatorTest.java:267)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3.38> but was: <3.33>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders(ShippingCostCalculatorTest.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <2.70>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost(ShippingCostCalculatorTest.java:70)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <42.64> but was: <41.18>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge(ShippingCostCalculatorTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.94> but was: <6.55>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder(ShippingCostCalculatorTest.java:261)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior(ShippingCostCalculatorTest.java:249)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <24.88> but was: <25.48>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <7.50> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket(ShippingCostCalculatorTest.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.85> but was: <5.80>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable(ShippingCostCalculatorTest.java:94)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(String)[1] -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(ShippingCostCalculatorTest.java:200)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.accept(ReferencePipeline.java:293)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:34)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <38.38> but was: <37.63>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge(ShippingCostCalculatorTest.java:255)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <49.92> but was: <53.04>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted(ShippingCostCalculatorTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders(ShippingCostCalculatorTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo:40->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior:249->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo:34->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder:261->assertQuote:28 expected: <6.94> but was: <6.55>
+[ERROR]   ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge:52->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge:64->assertQuote:28 expected: <3.38> but was: <3.33>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost:70->assertQuote:28 expected: <0.00> but was: <2.70>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders:106->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders:100->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions:267->assertQuote:28 expected: <22.41> but was: <18.49>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo:46->assertQuote:28 expected: <24.88> but was: <25.48>
+[ERROR]   ShippingCostCalculatorTest.maximumWeightIsAccepted:149->assertQuote:28 expected: <49.92> but was: <53.04>
+[ERROR]   ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted:155->assertQuote:28 expected: <5.72> but was: <5.82>
+[ERROR]   ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount:200->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge:255->assertQuote:28 expected: <38.38> but was: <37.63>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge:58->assertQuote:28 expected: <5.85> but was: <5.80>
+[ERROR]   ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable:94->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket:131->assertQuote:28 expected: <7.50> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge:143->assertQuote:28 expected: <42.64> but was: <41.18>
+[ERROR]   ShippingCostCalculatorTest.zeroSubtotalIsAccepted:177->assertQuote:28 expected: <6.25> but was: <6.45>
+[INFO] 
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.212 s
+[INFO] Finished at: 2026-10-11T22:09:26-04:00
+[INFO] ------------------------------------------------------------------------
+
+
+=== seeded fault SC-F2: free shipping requires subtotal > 75.00 instead of >= 75.00
+$ mvnw test -Dmaven.test.failure.ignore=true -Djacoco.skip=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] argLine set to empty
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] Tests run: 54, Failures: 22, Errors: 0, Skipped: 0, Time elapsed: 0.175 s <<< FAILURE! -- in edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge -- Time elapsed: 0.028 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge(ShippingCostCalculatorTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.72> but was: <5.82>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted(ShippingCostCalculatorTest.java:155)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted(ShippingCostCalculatorTest.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <22.41> but was: <18.49>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions(ShippingCostCalculatorTest.java:267)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3.38> but was: <3.33>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders(ShippingCostCalculatorTest.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <2.70>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost(ShippingCostCalculatorTest.java:70)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <42.64> but was: <41.18>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge(ShippingCostCalculatorTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.94> but was: <6.55>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder(ShippingCostCalculatorTest.java:261)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior(ShippingCostCalculatorTest.java:249)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <24.88> but was: <25.48>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <7.50> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket(ShippingCostCalculatorTest.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.85> but was: <5.80>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable(ShippingCostCalculatorTest.java:94)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(String)[1] -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(ShippingCostCalculatorTest.java:200)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.accept(ReferencePipeline.java:293)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:34)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingAtThreshold -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingAtThreshold(ShippingCostCalculatorTest.java:76)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <38.38> but was: <37.63>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge(ShippingCostCalculatorTest.java:255)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <49.92> but was: <53.04>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted(ShippingCostCalculatorTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders(ShippingCostCalculatorTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingUsesNumericSubtotalComparison -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingUsesNumericSubtotalComparison(ShippingCostCalculatorTest.java:88)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo:40->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior:249->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo:34->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder:261->assertQuote:28 expected: <6.94> but was: <6.55>
+[ERROR]   ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge:52->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge:64->assertQuote:28 expected: <3.38> but was: <3.33>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost:70->assertQuote:28 expected: <0.00> but was: <2.70>
+[ERROR]   ShippingCostCalculatorTest.freeShippingAtThreshold:76->assertQuote:28 expected: <0.00> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders:106->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders:100->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.freeShippingUsesNumericSubtotalComparison:88->assertQuote:28 expected: <0.00> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions:267->assertQuote:28 expected: <22.41> but was: <18.49>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo:46->assertQuote:28 expected: <24.88> but was: <25.48>
+[ERROR]   ShippingCostCalculatorTest.maximumWeightIsAccepted:149->assertQuote:28 expected: <49.92> but was: <53.04>
+[ERROR]   ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted:155->assertQuote:28 expected: <5.72> but was: <5.82>
+[ERROR]   ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount:200->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge:255->assertQuote:28 expected: <38.38> but was: <37.63>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge:58->assertQuote:28 expected: <5.85> but was: <5.80>
+[ERROR]   ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable:94->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket:131->assertQuote:28 expected: <7.50> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge:143->assertQuote:28 expected: <42.64> but was: <41.18>
+[ERROR]   ShippingCostCalculatorTest.zeroSubtotalIsAccepted:177->assertQuote:28 expected: <6.25> but was: <6.45>
+[INFO] 
+[ERROR] Tests run: 54, Failures: 22, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.223 s
+[INFO] Finished at: 2026-10-11T22:09:30-04:00
+[INFO] ------------------------------------------------------------------------
+
+
+=== seeded fault SC-F3: fuel surcharge applied before the promo code (matters for FLAT3)
+$ mvnw test -Dmaven.test.failure.ignore=true -Djacoco.skip=true
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] argLine set to empty
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ junit-eval-v2 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0, Time elapsed: 0.173 s <<< FAILURE! -- in edu.neu.testgen.ShippingCostCalculatorTest
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge -- Time elapsed: 0.029 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge(ShippingCostCalculatorTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.72> but was: <5.82>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted(ShippingCostCalculatorTest.java:155)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.zeroSubtotalIsAccepted(ShippingCostCalculatorTest.java:177)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <22.41> but was: <18.49>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions(ShippingCostCalculatorTest.java:267)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3.38> but was: <3.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <9.36> but was: <9.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders(ShippingCostCalculatorTest.java:100)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0.00> but was: <2.82>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost(ShippingCostCalculatorTest.java:70)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <42.64> but was: <41.18>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge(ShippingCostCalculatorTest.java:143)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.94> but was: <6.67>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder(ShippingCostCalculatorTest.java:261)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior(ShippingCostCalculatorTest.java:249)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <24.88> but was: <25.48>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <7.50> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket(ShippingCostCalculatorTest.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <5.85> but was: <5.80>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge(ShippingCostCalculatorTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable(ShippingCostCalculatorTest.java:94)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(String)[1] -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount(ShippingCostCalculatorTest.java:200)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.Streams$StreamBuilderImpl.forEachRemaining(Streams.java:411)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at java.base/java.util.stream.ReferencePipeline$7$1FlatMap.accept(ReferencePipeline.java:293)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <6.25> but was: <6.45>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:34)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <38.38> but was: <37.63>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge(ShippingCostCalculatorTest.java:255)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <49.92> but was: <53.04>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.maximumWeightIsAccepted(ShippingCostCalculatorTest.java:149)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders(ShippingCostCalculatorTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <15.60> but was: <14.56>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at edu.neu.testgen.ShippingCostCalculatorTest.assertQuote(ShippingCostCalculatorTest.java:28)
+	at edu.neu.testgen.ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo(ShippingCostCalculatorTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ShippingCostCalculatorTest.continentalStandardShippingWithoutPromo:40->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.decimalSubtotalAndWeightScalesDoNotChangeNumericBehavior:249->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.domesticStandardShippingWithoutPromo:34->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.expressAndFlat3DiscountAreAppliedInCorrectOrder:261->assertQuote:28 expected: <6.94> but was: <6.67>
+[ERROR]   ShippingCostCalculatorTest.expressShippingAppliesFactorBeforeFuelSurcharge:52->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountIsAppliedBeforeFuelSurcharge:64->assertQuote:28 expected: <3.38> but was: <3.45>
+[ERROR]   ShippingCostCalculatorTest.flat3DiscountNeverProducesNegativeCost:70->assertQuote:28 expected: <0.00> but was: <2.82>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToContinentalOrders:106->assertQuote:28 expected: <15.60> but was: <14.56>
+[ERROR]   ShippingCostCalculatorTest.freeShippingDoesNotApplyToExpressOrders:100->assertQuote:28 expected: <9.36> but was: <9.67>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingSupportsPromotions:267->assertQuote:28 expected: <22.41> but was: <18.49>
+[ERROR]   ShippingCostCalculatorTest.internationalStandardShippingWithoutPromo:46->assertQuote:28 expected: <24.88> but was: <25.48>
+[ERROR]   ShippingCostCalculatorTest.maximumWeightIsAccepted:149->assertQuote:28 expected: <49.92> but was: <53.04>
+[ERROR]   ShippingCostCalculatorTest.minimumPositiveWeightIsAccepted:155->assertQuote:28 expected: <5.72> but was: <5.82>
+[ERROR]   ShippingCostCalculatorTest.nullPromoCodeMeansNoDiscount:200->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountAppliesToHeavySurcharge:255->assertQuote:28 expected: <38.38> but was: <37.63>
+[ERROR]   ShippingCostCalculatorTest.ship10DiscountIsAppliedBeforeFuelSurcharge:58->assertQuote:28 expected: <5.85> but was: <5.80>
+[ERROR]   ShippingCostCalculatorTest.subtotalJustBelowFreeShippingThresholdIsChargeable:94->assertQuote:28 expected: <6.25> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveHalfKilogramUsesNextWeightBracket:131->assertQuote:28 expected: <7.50> but was: <6.45>
+[ERROR]   ShippingCostCalculatorTest.weightJustAboveTwentyKilogramsIncursHeavySurcharge:143->assertQuote:28 expected: <42.64> but was: <41.18>
+[ERROR]   ShippingCostCalculatorTest.zeroSubtotalIsAccepted:177->assertQuote:28 expected: <6.25> but was: <6.45>
+[INFO] 
+[ERROR] Tests run: 54, Failures: 20, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+See <repo>\junit-eval\target\surefire-reports for the individual test results.
+See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.210 s
+[INFO] Finished at: 2026-10-11T22:09:34-04:00
+[INFO] ------------------------------------------------------------------------
+
+$ mvnw clean test-compile org.pitest:pitest-maven:mutationCoverage -DtargetClasses=edu.neu.testgen.ShippingCostCalculator* -DtargetTests=edu.neu.testgen.ShippingCostCalculatorTest*
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.neu.testgen:junit-eval-v2 >--------------------
+[INFO] Building junit-eval-v2 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ junit-eval-v2 ---
+[INFO] Deleting <repo>\junit-eval\target
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (prepare-agent) @ junit-eval-v2 ---
+[INFO] argLine set to -javaagent:C:\\Users\\luole\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=E:\\Study\\NEU_Courses\\INFO7945\\v2\\junit-eval\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ junit-eval-v2 ---
+[INFO] skip non existing resourceDirectory <repo>\junit-eval\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ junit-eval-v2 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- pitest:1.30.0:mutationCoverage (default-cli) @ junit-eval-v2 ---
+[INFO] Root dir is : <repo>\junit-eval
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Log progress during mutation analysis
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Final field null assignment equivalent mutant filter
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found plugin : Basic test statistics
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Disable JaCoCo
+[INFO] Found shared classpath plugin : Normalise record attributes
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.14.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from <repo>\junit-eval\target\classes
+[INFO] Replacing properties in argLine -javaagent:C:\\Users\\luole\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=E:\\Study\\NEU_Courses\\INFO7945\\v2\\junit-eval\\target\\jacoco.exec
+22:09:37 PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+22:09:37 PIT >> INFO : Created 2 mutation test units in pre scan
+22:09:37 PIT >> INFO : Sending 1 test classes to minion
+22:09:37 PIT >> INFO : Sent tests to minion
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-22:09:38 PIT >> INFO : Calculated coverage in 0 seconds.
+22:09:38 PIT >> INFO : 0 tests took longer than 2000 ms
+22:09:38 PIT >> INFO : Slowest test ([engine:junit-jupiter]/[class:edu.neu.testgen.ShippingCostCalculatorTest]/[method:expressShippingAppliesFactorBeforeFuelSurcharge()]) took 19 ms
+22:09:38 PIT >> INFO : Largest test ([engine:junit-jupiter]/[class:edu.neu.testgen.ShippingCostCalculatorTest]/[method:expressShippingAppliesFactorBeforeFuelSurcharge()]) covered 73 blocks
+22:09:38 PIT >> INFO : Created 1 mutation test units
+/22:09:40 PIT >> INFO : Completed in 2 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+>> Generated 5 Killed 4 (80%)
+> KILLED 4 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 5 Killed 4 (80%)
+> KILLED 4 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+>> Generated 2 Killed 2 (100%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 5 Killed 5 (100%)
+> KILLED 5 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+>> Generated 10 Killed 7 (70%)
+> KILLED 7 SURVIVED 3 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+>> Generated 5 Killed 5 (100%)
+> KILLED 5 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+>> Generated 10 Killed 5 (50%)
+> KILLED 5 SURVIVED 5 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 EQUIVALENT 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : < 1 second
+> build mutation tests : < 1 second
+> run mutation analysis : 1 seconds
+--------------------------------------------------------------------------------
+> Total  : 2 seconds
+--------------------------------------------------------------------------------
+> 0 tests took longer than 2000 ms
+> Slowest test ([engine:junit-jupiter]/[class:edu.neu.testgen.ShippingCostCalculatorTest]/[method:expressShippingAppliesFactorBeforeFuelSurcharge()]) took 19 ms
+> Largest test ([engine:junit-jupiter]/[class:edu.neu.testgen.ShippingCostCalculatorTest]/[method:expressShippingAppliesFactorBeforeFuelSurcharge()]) covered 73 blocks
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 28/45 (62%)
+>> 1 tests examined
+>> Generated 42 mutations Killed 32 (76%)
+>> Mutations with no coverage 0. Test strength 76%
+>> Ran 105 tests (2.5 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.767 s
+[INFO] Finished at: 2026-10-11T22:09:40-04:00
+[INFO] ------------------------------------------------------------------------
+

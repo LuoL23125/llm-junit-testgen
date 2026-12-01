@@ -1,0 +1,109 @@
+task_id,timestamp_local,config,ui,setting,model_name_shown,thinking_observed,subject,run,prompt_version,chars,notes
+T001,2026-10-11T19:00:32-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Sonnet 5.5, Effort Medium",auto,TextWrapper,1,v2,7873,thought 16s
+T002,2026-10-11T19:19:55-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,ExpressionEvaluator,1,v2,10911,
+T003,2026-10-11T19:44:00-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,ShippingCostCalculator,1,v2,9674,
+T004,2026-10-11T19:49:11-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,TextWrapper,1,v2,9297,Thought for 24s
+T005,2026-10-11T21:04:34-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)",not shown (DeepSeek),yes,BankAccount,1,v2,27614,Thought for 9 seconds
+T006,2026-10-11T21:24:05-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)",not shown (DeepSeek),yes,TextWrapper,1,v2,6595,Thought for 61 seconds
+T007,2026-10-11T21:31:01-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,ShippingCostCalculator,1,v2,8800,Thought for 32s
+T008,2026-10-11T21:32:30-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,BankAccount,1,v2,25676,
+T009,2026-10-11T21:34:10-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)",not shown (DeepSeek),yes,ShippingCostCalculator,1,v2,12702,Thought for 17 seconds
+T010,2026-10-11T21:56:08-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,BankAccount,1,v2,31108,Thought for 26s
+T011,2026-10-11T21:38:49-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,ExpressionEvaluator,1,v2,17060,Thought for 26s
+T012,2026-10-11T21:38:25-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,TokenBucketRateLimiter,1,v2,13668,
+T013,2026-10-11T21:40:36-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,ShippingCostCalculator,1,v2,9545,there was no thinking this time with Haiku
+T014,2026-10-11T21:42:51-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,TokenBucketRateLimiter,1,v2,19234,Thought for 26s
+T015,2026-10-11T21:52:54-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,ExpressionEvaluator,1,v2,20512,Thought for 1m 43s
+T016,2026-10-11T21:54:22-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,ShippingCostCalculator,1,v2,12664,Thought for 59s
+T017,2026-10-11T21:55:12-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,TextWrapper,1,v2,12022,"Thought for 33s (added afterwards, 2026-10-11)"
+T018,2026-10-11T21:57:03-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,TextWrapper,1,v2,9881,
+T019,2026-10-11T22:00:04-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,TokenBucketRateLimiter,1,v2,11814,
+T020,2026-10-11T22:01:21-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,ExpressionEvaluator,1,v2,9107,
+T021,2026-10-11T22:02:55-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,BankAccount,1,v2,20468,
+T022,2026-10-11T22:04:29-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)","not shown (DeepSeek, DeepThink on)",yes,TokenBucketRateLimiter,1,v2,8844,Thought for 45 seconds
+T023,2026-10-11T22:06:22-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",no,LruCache,1,v2,15092,
+T024,2026-10-11T22:07:18-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,TextWrapper,1,v2,9594,
+T025,2026-10-11T23:00:57-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,LruCache,1,v2,17637,
+T026,2026-10-11T23:02:42-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,ExpressionEvaluator,1,v2,11727,
+T027,2026-10-11T23:04:07-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",no,BankAccount,1,v2,23618,
+T028,2026-10-11T23:06:15-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",auto,ExpressionEvaluator,1,v2,18922,Thought for 28s
+T029,2026-10-11T23:08:16-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",auto,ShippingCostCalculator,1,v2,9453,Thought for 17s
+T030,2026-10-11T23:09:36-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,BankAccount,1,v2,20709,
+T031,2026-10-11T23:10:53-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,LruCache,1,v2,17572,
+T032,2026-10-11T23:11:55-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,BankAccount,1,v2,17622,
+T033,2026-10-11T23:12:19-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,LruCache,1,v2,12222,
+T034,2026-10-11T23:13:31-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,TextWrapper,1,v2,8605,
+T035,2026-10-11T23:15:44-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,TokenBucketRateLimiter,1,v2,23300,Thought for 1m 19s
+T036,2026-10-11T23:16:20-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,ShippingCostCalculator,1,v2,10218,
+T037,2026-10-11T23:17:35-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,TokenBucketRateLimiter,1,v2,13382,
+T038,2026-10-11T23:18:29-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,ShippingCostCalculator,1,v2,12218,
+T039,2026-10-11T23:18:54-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,TextWrapper,1,v2,9134,
+T040,2026-10-11T23:20:39-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)",not shown (DeepSeek),yes,ExpressionEvaluator,1,v2,9072,Thought for 21 seconds
+T041,2026-10-11T23:22:49-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",no,LruCache,1,v2,21776,
+T042,2026-10-11T23:23:35-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)",not shown (DeepSeek),yes,LruCache,1,v2,19555,Thought for 7 seconds
+T043,2026-10-11T23:26:10-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,LruCache,1,v2,32768,Thought for 40s
+T044,2026-10-11T23:24:55-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,ShippingCostCalculator,1,v2,22530,
+T045,2026-10-11T23:26:37-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,TextWrapper,1,v2,14243,
+T046,2026-10-11T23:28:30-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,LruCache,1,v2,11939,
+T047,2026-10-11T23:29:06-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,ExpressionEvaluator,1,v2,17381,
+T048,2026-10-11T23:30:07-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",no,TokenBucketRateLimiter,1,v2,11652,
+T049,2026-10-11T23:34:51-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,BankAccount,1,v2,35617,Thought for 45s
+T050,2026-10-11T23:34:59-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,BankAccount,1,v2,17914,
+T051,2026-10-11T23:36:15-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,ExpressionEvaluator,1,v2,13817,
+T052,2026-10-11T23:37:52-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,TokenBucketRateLimiter,1,v2,14224,
+T053,2026-10-11T23:38:35-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,LruCache,1,v2,14978,
+T054,2026-10-11T23:39:50-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,TokenBucketRateLimiter,1,v2,11378,
+T055,2026-10-11T23:41:34-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,TokenBucketRateLimiter,2,v2,17754,Thought for 20s
+T056,2026-10-11T23:42:31-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,ShippingCostCalculator,2,v2,13910,
+T057,2026-10-11T23:43:50-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,TokenBucketRateLimiter,2,v2,14324,
+T058,2026-10-11T23:45:27-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",auto,ExpressionEvaluator,2,v2,11256,Thought for 34s
+T059,2026-10-11T23:47:09-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",no,BankAccount,2,v2,26366,
+T060,2026-10-11T23:50:36-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",no,LruCache,2,v2,22856,
+T061,2026-10-11T23:53:02-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,BankAccount,2,v2,32934,Thought for 22s
+T062,2026-10-11T23:54:15-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,LruCache,2,v2,13340,
+T063,2026-10-11T23:54:55-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,TokenBucketRateLimiter,2,v2,10298,
+T064,2026-10-11T23:55:42-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,ExpressionEvaluator,2,v2,13520,
+T065,2026-10-11T23:56:46-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,LruCache,2,v2,20543,
+T066,2026-10-11T23:59:29-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,TokenBucketRateLimiter,2,v2,24227,Thought for 53s
+T067,2026-10-12T00:02:22-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",no,LruCache,2,v2,19599,
+T068,2026-10-12T00:14:04-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)","not shown (DeepSeek, DeepThink on)",yes,BankAccount,2,v2,13897,Thought for 41 seconds
+T070,2026-10-12T00:03:56-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,TextWrapper,2,v2,9467,
+T071,2026-10-12T00:08:19-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,ExpressionEvaluator,2,v2,19050,Thought for 2m 1s
+T072,2026-10-12T00:11:07-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,ShippingCostCalculator,2,v2,15773,Thought for 46s
+T069,2026-10-12T00:15:50-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)","not shown (DeepSeek, DeepThink on)",yes,ExpressionEvaluator,2,v2,10878,Thought for 32 seconds
+T073,2026-10-12T00:17:39-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,LruCache,2,v2,17750,
+T074,2026-10-12T00:19:45-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)","not shown (DeepSeek, DeepThink on)",yes,LruCache,2,v2,18703,Thought for 4 seconds
+T075,2026-10-12T00:21:13-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,ExpressionEvaluator,2,v2,14793,
+T076,2026-10-12T00:22:11-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,BankAccount,2,v2,16505,
+T077,2026-10-12T00:24:48-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,ExpressionEvaluator,2,v2,15321,Thought for 40s
+T078,2026-10-12T00:27:21-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)","not shown (DeepSeek, DeepThink on)",yes,TextWrapper,2,v2,6562,Thought for 41 seconds
+T079,2026-10-12T00:29:23-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,BankAccount,2,v2,24151,
+T080,2026-10-12T00:31:20-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,BankAccount,2,v2,38038,Thought for 18s
+T081,2026-10-12T00:31:02-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,TokenBucketRateLimiter,2,v2,12256,
+T082,2026-10-12T00:32:33-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)","not shown (DeepSeek, DeepThink on)",yes,TokenBucketRateLimiter,2,v2,11044,Thought for 11 seconds
+T083,2026-10-12T00:33:34-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,ShippingCostCalculator,2,v2,15067,
+T084,2026-10-12T00:35:17-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",auto,TextWrapper,2,v2,8662,Thought for 18s
+T085,2026-10-12T00:35:33-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,ExpressionEvaluator,2,v2,10143,
+T086,2026-10-12T00:38:09-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,TextWrapper,2,v2,17095,Thought for 48s
+T087,2026-10-12T00:38:42-04:00,deepseek-think,chat.deepseek.com,"DeepThink ON, Search OFF (thinking: yes)","not shown (DeepSeek, DeepThink on)",yes,ShippingCostCalculator,2,v2,12468,Thought for 31 seconds
+T088,2026-10-12T00:39:52-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",auto,ShippingCostCalculator,2,v2,9439,Thought for 15s
+T089,2026-10-12T00:40:12-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,TextWrapper,2,v2,9128,
+T090,2026-10-12T00:41:42-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,TextWrapper,2,v2,10218,Thought for 21s
+T091,2026-10-12T00:42:07-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,BankAccount,2,v2,21233,
+T092,2026-10-12T00:44:13-04:00,claude-opus,claude.ai,"Opus 5.5, Effort Medium (default)","Claude Opus 5.5, Effort Medium",auto,ShippingCostCalculator,2,v2,11534,Thought for 50s
+T093,2026-10-12T00:43:27-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,LruCache,2,v2,11937,
+T094,2026-10-12T00:44:42-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,BankAccount,2,v2,15454,
+T095,2026-10-12T00:45:48-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",no,LruCache,2,v2,19830,
+T096,2026-10-12T00:50:17-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"model_shown: Gemini 3.8 Flash, Low",no,TextWrapper,2,v2,6375,
+T097,2026-10-12T00:47:52-04:00,gemini,gemini.google.com,logged in; pick 3.8 Flash manually (NOT Auto); thinking level Low,"Gemini 3.8 Flash, Low",no,TokenBucketRateLimiter,2,v2,10428,
+T098,2026-10-12T00:49:16-04:00,claude-opus-high,claude.ai,"Opus 5.5, Effort HIGH (thinking: yes)","Claude Opus 5.5, Effort High",yes,LruCache,2,v2,17807,Thought for 29s
+T099,2026-10-12T00:49:28-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,TokenBucketRateLimiter,2,v2,16089,
+T100,2026-10-12T00:51:30-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",auto,ExpressionEvaluator,2,v2,14392,Thought for 41s
+T101,2026-10-12T00:52:04-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,TextWrapper,2,v2,9155,
+T102,2026-10-12T00:53:10-04:00,chatgpt,chatgpt.com,"free account, default model; Think button OFF (if it still shows 'Thought for ...', thinking: auto)",not shown (ChatGPT free),no,ShippingCostCalculator,2,v2,10504,
+T103,2026-10-12T00:54:00-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",auto,BankAccount,2,v2,19882,Thought for 31s
+T104,2026-10-12T00:55:18-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,TextWrapper,2,v2,14473,
+T105,2026-10-12T00:55:51-04:00,claude-sonnet,claude.ai,"Sonnet 5.5, Effort Medium (default)","Claude Sonnet 5.5, Effort Medium",auto,TokenBucketRateLimiter,2,v2,14028,Thought for 19s
+T106,2026-10-12T00:57:46-04:00,claude-haiku,claude.ai,"Haiku 5.5, Effort Medium (default)","Claude Haiku 5.5, Effort Medium",auto,ShippingCostCalculator,2,v2,7783,Thought for 54s
+T107,2026-10-12T00:57:14-04:00,deepseek,chat.deepseek.com,"DeepThink OFF, Search OFF",not shown (DeepSeek),no,ShippingCostCalculator,2,v2,14337,
+T108,2026-10-12T00:59:02-04:00,llama,meta.ai,mode Instant (not Thinking),"not shown (Meta AI, Instant)",auto,ExpressionEvaluator,2,v2,14904,

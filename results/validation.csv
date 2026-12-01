@@ -1,0 +1,7 @@
+config,subject,run,compiles_as_is,repaired,repair_note,tests_total,tests_passed,tests_failed,pass_rate,flaky_tests,line_cov,branch_cov,faults_total,faults_detected,fault_detection,faults_detected_ids,mutants_total,mutants_killed,mutation_score,test_methods,parameterized_methods,test_loc,assertions,assertions_per_test,smelly_test_ratio,smell_assertion_roulette,smell_empty_test,smell_unknown_test,smell_conditional_logic,smell_exception_handling,smell_sleepy_test,smell_redundant_print,smell_duplicate_assert,smell_redundant_assertion,smell_magic_number,smell_disabled_test,notes
+validation,BankAccount,ref,yes,no,,7,7,0,1.000,0,0.978,0.971,3,3,1.000,BA-F1 BA-F2 BA-F3,69,66,0.957,7,0,115,38,5.43,1.000,7,0,0,0,0,0,0,1,0,7,0,
+validation,ExpressionEvaluator,ref,yes,no,,41,41,0,1.000,0,0.972,0.935,3,3,1.000,EE-F1 EE-F2 EE-F3,141,116,0.823,9,3,67,11,1.22,0.889,5,0,3,0,0,0,0,0,0,3,0,
+validation,LruCache,ref,yes,no,,7,7,0,1.000,0,1.000,1.000,3,3,1.000,LRU-F1 LRU-F2 LRU-F3,52,50,0.962,7,0,96,33,4.71,1.000,7,0,0,0,0,0,0,2,0,6,0,
+validation,ShippingCostCalculator,ref,yes,no,,12,12,0,1.000,0,1.000,1.000,3,3,1.000,SC-F1 SC-F2 SC-F3,42,41,0.976,2,1,41,7,3.50,1.000,1,0,1,0,0,0,0,0,0,1,0,
+validation,TextWrapper,ref,yes,no,,5,5,0,1.000,0,1.000,1.000,3,3,1.000,TW-F1 TW-F2 TW-F3,67,64,0.955,5,0,43,21,4.20,1.000,5,0,0,0,0,0,0,0,0,0,0,
+validation,TokenBucketRateLimiter,ref,yes,no,,6,6,0,1.000,0,1.000,1.000,3,3,1.000,TB-F1 TB-F2 TB-F3,56,44,0.786,6,0,77,32,5.33,1.000,6,0,0,0,0,0,0,3,0,6,0,
